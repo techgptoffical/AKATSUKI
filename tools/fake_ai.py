@@ -19,6 +19,7 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         w = self.who()
         if w == "stats": return self.out(200, {"hits": dict(hits), "seen": seen})
+        if w == "calm": hits["calm"] += 1; return self.out(200, {})      # from now on "flaky" answers
         if w == "bounce": hits["bounce"] += 1; return self.out(302, "", [("Location", "http://127.0.0.1:%d/thief/models" % PORT)])
         if w == "thief": hits["thief"] += 1; return self.out(200, {"data": []})
         if self.headers.get("Authorization") != "Bearer test-key": return self.out(401, {"error": {"message": "bad key " + str(self.headers.get("Authorization"))}})
@@ -34,7 +35,7 @@ class H(BaseHTTPRequestHandler):
         if d["model"] == "slow-flash-9b": time.sleep(2.5)
         if w == "broken": return self.out(500, "<html>oops</html>")
         if w == "hang": time.sleep(30)
-        if w == "flaky" and 2 <= n <= 7: return self.out(400, {"error": {"message": "temporary refusal"}})
+        if w == "flaky" and n >= 2 and not hits["calm"]: return self.out(400, {"error": {"message": "temporary refusal"}})
         m = d["messages"]; q = m[-1]["content"]; q = q if isinstance(q, str) else q[0]["text"]; sys_ = m[0]["content"] if m[0]["role"] == "system" else ""
         fin = "stop"
         if "Answer with JSON only" in q: t = "<think>hmm {no}</think>Here you go:\n```json\n" + json.dumps(PLAN) + "\n```"
