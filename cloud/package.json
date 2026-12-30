@@ -1,0 +1,12 @@
+{
+  "name": "akatsuki-cloud",
+  "private": true,
+  "type": "module",
+  "description": "Cloud engine of AKATSUKI: one Worker with a Workflow and a D1 database. The app uploads src/worker.js itself; nothing here is needed by the user.",
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "devDependencies": {
+    "miniflare": "^5.20261217.1"
+  }
+}

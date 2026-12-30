@@ -1,0 +1,390 @@
+{
+ "_note": "Eleven role slots. display_name is the public name. An optional characters folder beside the app may supply sprites and names, see docs/SPRITE_GUIDE.md.",
+ "agents": [
+  {
+   "slot": "engineering",
+   "order": 1,
+   "title": "Six-Discipline Engineering",
+   "ability": "Six-Fold Foundry",
+   "personality": "serious, analytical, quietly proud of clean work",
+   "height": 1.86,
+   "primary": "#3F5873",
+   "secondary": "#D8A24A",
+   "accent": "#EDE6D6",
+   "style": {
+    "stride": 1.12,
+    "tempo": 0.88,
+    "sway": 0.35,
+    "posture": 0.05,
+    "gesture": 0.7,
+    "sit": "lean_forward",
+    "sleep": "side"
+   },
+   "likes": {
+    "read": 0.4,
+    "garden": 0.4,
+    "social": 0.4,
+    "game": 0.5,
+    "tv": 0.3,
+    "swing": 0.1
+   },
+   "voice": {
+    "pitch": 0.78,
+    "rate": 0.92
+   },
+   "display_name": "Engineering",
+   "model": "",
+   "color": "#3F6FA8"
+  },
+  {
+   "slot": "knowledge",
+   "order": 2,
+   "title": "Knowledge Control",
+   "ability": "Living Index",
+   "personality": "organised, professional, dry humour",
+   "height": 1.66,
+   "primary": "#2F6B57",
+   "secondary": "#EBDDBF",
+   "accent": "#B5483A",
+   "style": {
+    "stride": 0.88,
+    "tempo": 1.02,
+    "sway": 0.45,
+    "posture": 0.0,
+    "gesture": 0.6,
+    "sit": "crossed",
+    "sleep": "back"
+   },
+   "likes": {
+    "read": 1.0,
+    "garden": 0.7,
+    "social": 0.4,
+    "game": 0.2,
+    "tv": 0.2,
+    "swing": 0.4
+   },
+   "voice": {
+    "pitch": 1.15,
+    "rate": 1.0
+   },
+   "display_name": "Knowledge",
+   "model": "",
+   "color": "#2F8A63"
+  },
+  {
+   "slot": "desktop",
+   "order": 3,
+   "title": "Computer Operations",
+   "ability": "Glasswalk",
+   "personality": "calm, concise, observant",
+   "height": 1.76,
+   "primary": "#24505A",
+   "secondary": "#A9D3CF",
+   "accent": "#F2B45A",
+   "style": {
+    "stride": 0.98,
+    "tempo": 0.9,
+    "sway": 0.25,
+    "posture": 0.02,
+    "gesture": 0.4,
+    "sit": "relaxed",
+    "sleep": "side"
+   },
+   "likes": {
+    "read": 0.8,
+    "garden": 0.9,
+    "social": 0.3,
+    "game": 0.5,
+    "tv": 0.2,
+    "swing": 0.3
+   },
+   "voice": {
+    "pitch": 0.92,
+    "rate": 0.94
+   },
+   "display_name": "Desktop",
+   "model": "",
+   "color": "#1FA3A3"
+  },
+  {
+   "slot": "research",
+   "order": 4,
+   "title": "Deep Research",
+   "ability": "Sounding Line",
+   "personality": "curious, confident, tells sea stories",
+   "height": 1.8,
+   "primary": "#E3B23C",
+   "secondary": "#1D5C73",
+   "accent": "#F3EFE4",
+   "style": {
+    "stride": 1.1,
+    "tempo": 1.05,
+    "sway": 0.9,
+    "posture": -0.02,
+    "gesture": 1.0,
+    "sit": "sprawl",
+    "sleep": "starfish"
+   },
+   "likes": {
+    "read": 0.7,
+    "garden": 0.8,
+    "social": 0.9,
+    "game": 0.5,
+    "tv": 0.6,
+    "swing": 0.4
+   },
+   "voice": {
+    "pitch": 0.85,
+    "rate": 1.05
+   },
+   "display_name": "Research",
+   "model": "",
+   "color": "#E3B23C"
+  },
+  {
+   "slot": "automation",
+   "order": 5,
+   "title": "Automation Architecture",
+   "ability": "Clockwork Crew",
+   "personality": "precise, technical, impatient with waste",
+   "height": 1.52,
+   "primary": "#6E4A3A",
+   "secondary": "#D9C7A3",
+   "accent": "#B98A3C",
+   "style": {
+    "stride": 0.8,
+    "tempo": 1.2,
+    "sway": 0.3,
+    "posture": 0.04,
+    "gesture": 0.8,
+    "sit": "perch",
+    "sleep": "curl"
+   },
+   "likes": {
+    "read": 0.5,
+    "garden": 0.2,
+    "social": 0.3,
+    "game": 0.9,
+    "tv": 0.3,
+    "swing": 0.2
+   },
+   "voice": {
+    "pitch": 1.05,
+    "rate": 1.12
+   },
+   "display_name": "Automation",
+   "model": "",
+   "color": "#8A5A3C"
+  },
+  {
+   "slot": "creative",
+   "order": 6,
+   "title": "Creative Production",
+   "ability": "Colour Cascade",
+   "personality": "energetic, playful, opinionated about palettes",
+   "height": 1.6,
+   "primary": "#FBF4E6",
+   "secondary": "#4AA3DF",
+   "accent": "#F2C14E",
+   "style": {
+    "stride": 0.95,
+    "tempo": 1.25,
+    "sway": 1.2,
+    "posture": -0.02,
+    "gesture": 1.5,
+    "sit": "cross_legged",
+    "sleep": "starfish"
+   },
+   "likes": {
+    "read": 0.2,
+    "garden": 0.7,
+    "social": 1.0,
+    "game": 0.9,
+    "tv": 0.7,
+    "swing": 1.0
+   },
+   "voice": {
+    "pitch": 1.35,
+    "rate": 1.12
+   },
+   "display_name": "Creative",
+   "model": "",
+   "color": "#EE7FA0"
+  },
+  {
+   "slot": "recovery",
+   "order": 7,
+   "title": "Persistent Execution",
+   "ability": "Relight",
+   "personality": "persistent, direct, impossible to discourage",
+   "height": 1.7,
+   "primary": "#D9562B",
+   "secondary": "#33373D",
+   "accent": "#F5E27A",
+   "style": {
+    "stride": 1.08,
+    "tempo": 1.12,
+    "sway": 0.8,
+    "posture": 0.03,
+    "gesture": 1.2,
+    "sit": "wide",
+    "sleep": "front"
+   },
+   "likes": {
+    "read": 0.1,
+    "garden": 0.5,
+    "social": 0.7,
+    "game": 0.9,
+    "tv": 0.6,
+    "swing": 0.4
+   },
+   "voice": {
+    "pitch": 0.82,
+    "rate": 1.08
+   },
+   "display_name": "Recovery",
+   "model": "",
+   "color": "#D9562B"
+  },
+  {
+   "slot": "resources",
+   "order": 8,
+   "title": "Resource Stewardship",
+   "ability": "Five Vaults",
+   "personality": "practical, thrifty, unexpectedly generous with food",
+   "height": 1.64,
+   "primary": "#4E6B3A",
+   "secondary": "#EFE3C8",
+   "accent": "#C9A13B",
+   "style": {
+    "stride": 0.84,
+    "tempo": 0.82,
+    "sway": 0.7,
+    "posture": -0.04,
+    "gesture": 0.6,
+    "sit": "settled",
+    "sleep": "back"
+   },
+   "likes": {
+    "read": 0.6,
+    "garden": 0.8,
+    "social": 0.6,
+    "game": 0.6,
+    "tv": 0.7,
+    "swing": 0.1
+   },
+   "voice": {
+    "pitch": 0.72,
+    "rate": 0.88
+   },
+   "display_name": "Resources",
+   "model": "",
+   "color": "#7C9A3A"
+  },
+  {
+   "slot": "command",
+   "order": 9,
+   "title": "Supreme Command",
+   "ability": "Daybreak Conduction",
+   "personality": "strategic, authoritative, warm under pressure",
+   "height": 1.74,
+   "primary": "#F1E8D8",
+   "secondary": "#E08A4F",
+   "accent": "#2F5D62",
+   "style": {
+    "stride": 1.05,
+    "tempo": 0.95,
+    "sway": 0.5,
+    "posture": 0.03,
+    "gesture": 1.1,
+    "sit": "upright",
+    "sleep": "back"
+   },
+   "likes": {
+    "read": 0.7,
+    "garden": 0.6,
+    "social": 0.8,
+    "game": 0.3,
+    "tv": 0.2,
+    "swing": 0.1
+   },
+   "voice": {
+    "pitch": 0.95,
+    "rate": 0.98
+   },
+   "display_name": "Command",
+   "model": "",
+   "color": "#F0954E"
+  },
+  {
+   "slot": "evolution",
+   "order": 10,
+   "title": "Research and Evolution",
+   "ability": "Crucible",
+   "personality": "experimental, intellectually curious, asks one question too many",
+   "height": 1.72,
+   "primary": "#F4F4F0",
+   "secondary": "#8E6BD1",
+   "accent": "#7ED3B2",
+   "style": {
+    "stride": 0.96,
+    "tempo": 1.08,
+    "sway": 0.6,
+    "posture": 0.06,
+    "gesture": 1.0,
+    "sit": "lean_forward",
+    "sleep": "curl"
+   },
+   "likes": {
+    "read": 0.8,
+    "garden": 0.5,
+    "social": 0.5,
+    "game": 0.6,
+    "tv": 0.4,
+    "swing": 0.5
+   },
+   "voice": {
+    "pitch": 1.1,
+    "rate": 1.04
+   },
+   "display_name": "Evolution",
+   "model": "",
+   "color": "#8E6BD1"
+  },
+  {
+   "slot": "oversight",
+   "order": 11,
+   "title": "System Authority",
+   "ability": "Keystone",
+   "personality": "controlled, fair, notices everything",
+   "height": 1.92,
+   "primary": "#26324F",
+   "secondary": "#8C97A8",
+   "accent": "#D8B75B",
+   "style": {
+    "stride": 1.0,
+    "tempo": 0.84,
+    "sway": 0.15,
+    "posture": 0.0,
+    "gesture": 0.35,
+    "sit": "upright",
+    "sleep": "back"
+   },
+   "likes": {
+    "read": 0.7,
+    "garden": 0.7,
+    "social": 0.4,
+    "game": 0.5,
+    "tv": 0.2,
+    "swing": 0.1
+   },
+   "voice": {
+    "pitch": 0.65,
+    "rate": 0.86
+   },
+   "display_name": "Oversight",
+   "model": "",
+   "color": "#2C3E73"
+  }
+ ]
+}

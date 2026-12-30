@@ -1,0 +1,8 @@
+.tmp/
+.godot-path
+build/
+characters/
+game/.godot/
+node_modules/
+.wrangler/
+__pycache__/

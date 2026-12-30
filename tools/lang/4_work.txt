@@ -1,0 +1,179 @@
+# what agents are doing, questions and notices
+I need a connected AI service for this. Open Settings, then AI providers. A free one connects in one click. | इसके लिए मुझे एक जुड़ी हुई AI सेवा चाहिए। सेटिंग्स में AI सेवाएँ खोलें। मुफ़्त सेवा एक क्लिक में जुड़ती है। | Iske liye mujhe ek judi hui AI service chahiye. Settings mein AI services kholo. Free wali ek click mein judti hai.
+Stopped by the owner | मालिक ने रोका | Owner ne roka
+Stopped. | रोक दिया। | Rok diya.
+I used all my steps before finishing. Tell me to continue if you want me to go on. | काम पूरा होने से पहले मेरे सारे चरण ख़त्म हो गए। आगे बढ़ना हो तो “जारी रखो” कहें। | Kaam poora hone se pehle mere saare steps khatam ho gaye. Aage badhna ho to “jaari rakho” bolo.
+Searching for “%s” | “{1}” खोज रहे हैं | “{1}” search kar rahe hain
+Searching %s for %s | {1} पर {2} खोज रहे हैं | {1} par {2} search kar rahe hain
+Reading %s | {1} पढ़ रहे हैं | {1} padh rahe hain
+Opening %s | {1} खोल रहे हैं | {1} khol rahe hain
+Looking at the screen | स्क्रीन देख रहे हैं | Screen dekh rahe hain
+Clicking %s | {1} पर क्लिक कर रहे हैं | {1} par click kar rahe hain
+a control | एक बटन | ek button
+Typing | टाइप कर रहे हैं | Type kar rahe hain
+Pressing %s | {1} दबा रहे हैं | {1} daba rahe hain
+Listing %s | सूची: {1} | List: {1}
+Finding %s | ढूँढ रहे हैं: {1} | Dhoond rahe hain: {1}
+Moving %s | ले जा रहे हैं: {1} | Move kar rahe hain: {1}
+Starting a mission | मिशन शुरू कर रहे हैं | Mission shuru kar rahe hain
+Starting a mission in the cloud | क्लाउड में मिशन शुरू कर रहे हैं | Cloud mein mission shuru kar rahe hain
+Looking at the cloud | क्लाउड देख रहे हैं | Cloud dekh rahe hain
+Asking %s | {1} से पूछ रहे हैं | {1} se pooch rahe hain
+Switching to %s | {1} पर जा रहे हैं | {1} par ja rahe hain
+Closing %s | {1} बंद कर रहे हैं | {1} band kar rahe hain
+Remembering | याद रख रहे हैं | Yaad rakh rahe hain
+Working for %s | {1} के लिए काम कर रहे हैं | {1} ke liye kaam kar rahe hain
+Working on your computer | आपके कंप्यूटर पर काम कर रहे हैं | Aapke computer par kaam kar rahe hain
+Let %s %s? | {1} को {2}? | {1} ko {2}?
+open this | यह खोलने दें | yeh kholne dein
+see your screen for this job | इस काम के लिए स्क्रीन देखने दें | is kaam ke liye screen dekhne dein
+use your mouse and keyboard for this job | इस काम के लिए माउस और कीबोर्ड चलाने दें | is kaam ke liye mouse aur keyboard chalane dein
+change your files for this job | इस काम के लिए फ़ाइलें बदलने दें | is kaam ke liye files badalne dein
+read this | यह पढ़ने दें | yeh padhne dein
+Let %s use your computer for this job? | इस काम के लिए {1} को आपका कंप्यूटर इस्तेमाल करने दें? | Is kaam ke liye {1} ko aapka computer use karne dein?
+Sees windows, clicks and types. Window text goes to your AI service. | विंडो देखते हैं, क्लिक और टाइप करते हैं। विंडो का टेक्स्ट आपकी AI सेवा को जाता है। | Windows dekhte hain, click aur type karte hain. Window ka text aapki AI service ko jaata hai.
+No | नहीं | Nahi
+Teach %s this lesson? | {1} को यह सबक सिखाएँ? | {1} ko yeh lesson sikhayein?
+%s will keep this lesson | {1} यह सबक याद रखेंगे | {1} yeh lesson yaad rakhenge
+Move this to the Recycle Bin? | इसे रीसायकल बिन में डालें? | Ise Recycle Bin mein daalein?
+Allow this step? | इस कदम की अनुमति दें? | Yeh step allow karein?
+You used the mouse or keyboard, so I let go. Shall I continue? | आपने माउस या कीबोर्ड इस्तेमाल किया, इसलिए मैंने छोड़ दिया। क्या जारी रखूँ? | Aapne mouse ya keyboard use kiya, isliye maine chhod diya. Kya jaari rakhun?
+Once you press Continue, please leave them alone until I am done. | “जारी रखें” दबाने के बाद, काम पूरा होने तक उन्हें न छुएँ। | “Jaari rakho” dabane ke baad, kaam poora hone tak unhe mat chhuo.
+Continuing | जारी है | Jaari hai
+You took control back, so I stopped. | आपने नियंत्रण वापस ले लिया, इसलिए मैं रुक गया। | Aapne control wapas le liya, isliye main ruk gaya.
+Emergency stop pressed. Everything has stopped. | आपातकालीन रोक दबाई गई। सब कुछ रुक गया है। | Emergency stop dabaya gaya. Sab kuch ruk gaya hai.
+Save this workflow? | यह वर्कफ़्लो सेव करें? | Yeh workflow save karein?
+# missions
+Carry out the goal | लक्ष्य पूरा करना | Goal poora karna
+Review the result | नतीजे की जाँच | Result ki jaanch
+queued, free again in %s | कतार में, {1} में फिर ख़ाली | queue mein, {1} mein phir free
+Queued, free again in %s | कतार में, {1} में फिर ख़ाली | Queue mein, {1} mein phir free
+Every free option is at its limit. Waiting %s for the next one. | हर मुफ़्त विकल्प की सीमा पूरी है। अगले के लिए {1} का इंतज़ार। | Har free option ki limit poori hai. Agle ke liye {1} ka intezaar.
+repairing %d fault%s | {1} ग़लतियाँ ठीक हो रही हैं | {1} galtiyan theek ho rahi hain
+%s: the file check found %d fault%s. Sent back for repair. | {1}: फ़ाइल जाँच में {2} ग़लतियाँ मिलीं। सुधार के लिए वापस भेजा। | {1}: file check mein {2} galtiyan mili. Theek karne ke liye wapas bheja.
+“%s” was not done: %s was asked for but not delivered. Continue it to try again, or choose another model for %s. | “{1}” नहीं हुआ: {2} माँगा गया था पर नहीं मिला। फिर कोशिश के लिए जारी रखें, या {3} के लिए दूसरा मॉडल चुनें। | “{1}” nahi hua: {2} maanga gaya tha par nahi mila. Phir try karne ke liye jaari rakho, ya {3} ke liye doosra model chuno.
+Not saved to Documents. The work stays in the app's mission folder. | Documents में सेव नहीं किया। काम ऐप के मिशन फ़ोल्डर में रहेगा। | Documents mein save nahi kiya. Kaam app ke mission folder mein rahega.
+Some files could not be written to %s. Check free space and folder access, then approve again. | कुछ फ़ाइलें {1} में नहीं लिखी जा सकीं। ख़ाली जगह और फ़ोल्डर की अनुमति जाँचें, फिर मंज़ूरी दें। | Kuch files {1} mein nahi likhi ja saki. Khaali jagah aur folder access check karo, phir approve karo.
+Saved to %s | यहाँ सेव हुआ: {1} | Yahan save hua: {1}
+%s paused: %s. Finished steps are kept. Open Missions to resume it. | {1} रुका: {2}। पूरे हुए चरण सुरक्षित हैं। जारी रखने के लिए मिशन खोलें। | {1} ruka: {2}. Poore hue steps safe hain. Jaari rakhne ke liye Missions kholo.
+Restored %s | {1} फिर चालू | {1} phir chalu
+There is no history yet | अभी कोई इतिहास नहीं है | Abhi koi history nahi hai
+# services
+Saved API keys could not be opened on this Windows account. Please enter them again. | सेव की हुई API कुंजियाँ इस Windows अकाउंट पर नहीं खुल सकीं। कृपया फिर डालें। | Save ki hui API keys is Windows account par nahi khul saki. Please phir se daalo.
+Windows could not encrypt the key, so it was not saved. It works until you close the app. | Windows कुंजी एन्क्रिप्ट नहीं कर सका, इसलिए वह सेव नहीं हुई। ऐप बंद होने तक काम करेगी। | Windows key encrypt nahi kar saka, isliye save nahi hui. App band hone tak kaam karegi.
+The address redirects elsewhere, so the key was not sent on | यह पता कहीं और भेजता है, इसलिए कुंजी आगे नहीं भेजी गई | Yeh address kahin aur bhejta hai, isliye key aage nahi bheji gayi
+Address not found. Check the internet connection | पता नहीं मिला। इंटरनेट कनेक्शन जाँचें | Address nahi mila. Internet connection check karo
+Secure connection failed | सुरक्षित कनेक्शन नहीं बना | Secure connection nahi bana
+The service returned an error page | सेवा ने त्रुटि वाला पेज लौटाया | Service ne error page diya
+The key was not accepted | कुंजी स्वीकार नहीं हुई | Key accept nahi hui
+The key was refused for this service | इस सेवा ने कुंजी मना कर दी | Is service ne key mana kar di
+No model list at this address | इस पते पर मॉडलों की सूची नहीं है | Is address par models ki list nahi hai
+Unexpected answer (%d) | अनपेक्षित जवाब ({1}) | Ajeeb jawaab ({1})
+%d models, %d available to you | {1} मॉडल, {2} आपके लिए उपलब्ध | {1} models, {2} aapke liye available
+%s is connected, but it has no free model to test with. | {1} जुड़ा है, पर जाँचने के लिए कोई मुफ़्त मॉडल नहीं है। | {1} juda hai, par test karne ke liye koi free model nahi hai.
+No usable model found. | कोई काम का मॉडल नहीं मिला। | Koi kaam ka model nahi mila.
+Working. %d models available to you | काम कर रहा है। आपके लिए {1} मॉडल उपलब्ध | Chal raha hai. Aapke liye {1} models available
+Key accepted, but the limit is used up for now | कुंजी स्वीकार हुई, पर अभी सीमा पूरी है | Key accept hui, par abhi limit poori hai
+The model sent an empty reply | मॉडल ने ख़ाली जवाब भेजा | Model ne khaali jawaab bheja
+No provider is connected | कोई सेवा जुड़ी नहीं है | Koi service judi nahi hai
+No free model that can read images is connected | तस्वीर पढ़ने वाला कोई मुफ़्त मॉडल जुड़ा नहीं है | Photo padhne wala koi free model juda nahi hai
+Every free option is resting. The first is available again in %s. | सभी मुफ़्त विकल्प रुके हैं। पहला {1} में फिर मिलेगा। | Saare free options ruke hain. Pehla {1} mein phir milega.
+%s no longer accepts the key. | {1} अब यह कुंजी स्वीकार नहीं करता। | {1} ab yeh key accept nahi karta.
+Out of credit. Nothing was charged by this app | क्रेडिट ख़त्म। इस ऐप ने कोई पैसा नहीं लिया | Credit khatam. Is app ne koi paisa nahi liya
+No connected service can understand speech | कोई जुड़ी हुई सेवा बोली नहीं समझ सकती | Koi judi hui service boli nahi samajh sakti
+%d s | {1} सेकंड | {1} second
+%d min | {1} मिनट | {1} minute
+# live voice
+The live voice service cannot be reached. | लाइव आवाज़ सेवा तक नहीं पहुँच सके। | Live awaaz service tak nahi pahunch sake.
+Google did not accept the Gemini key for live voice. Check it in Settings, AI providers. | Google ने लाइव आवाज़ के लिए Gemini कुंजी स्वीकार नहीं की। सेटिंग्स, AI सेवाएँ में जाँचें। | Google ne live awaaz ke liye Gemini key accept nahi ki. Settings, AI services mein check karo.
+The free live voice allowance is used up for now. Speaking goes on the simple way until it is back. | लाइव आवाज़ की मुफ़्त सीमा अभी पूरी है। तब तक बातचीत साधारण तरीक़े से चलेगी। | Live awaaz ki free limit abhi poori hai. Tab tak baatcheet simple tareeke se chalegi.
+The live voice line dropped%s. | लाइव आवाज़ का कनेक्शन टूट गया{1}। | Live awaaz ka connection toot gaya{1}.
+The live voice service did not answer. | लाइव आवाज़ सेवा ने जवाब नहीं दिया। | Live awaaz service ne jawaab nahi diya.
+The voice line rests after a long silence. Press the microphone to go on. | लंबी चुप्पी के बाद आवाज़ रुक गई है। जारी रखने के लिए माइक दबाएँ। | Lambi chuppi ke baad awaaz ruk gayi hai. Jaari rakhne ke liye mic dabao.
+End the conversation first. | पहले बातचीत ख़त्म करें। | Pehle baatcheet khatam karo.
+The line was closed | कनेक्शन बंद हो गया | Connection band ho gaya
+The service cannot be reached | सेवा तक नहीं पहुँच सके | Service tak nahi pahunch sake
+The service did not answer | सेवा ने जवाब नहीं दिया | Service ne jawaab nahi diya
+# quick orders
+Volume up | आवाज़ बढ़ाई | Volume badhaya
+Volume down | आवाज़ घटाई | Volume kam kiya
+Sound switched on or off | आवाज़ चालू या बंद की | Sound on ya off kiya
+Play or pause | चलाया या रोका | Play ya pause
+Next track | अगला गाना | Agla gaana
+Showing the desktop | डेस्कटॉप दिखा रहे हैं | Desktop dikha rahe hain
+# composed at run time
+Creating %s | बना रहे हैं: {1} | Bana rahe hain: {1}
+Copying %s | कॉपी कर रहे हैं: {1} | Copy kar rahe hain: {1}
+Deleting %s | मिटा रहे हैं: {1} | Delete kar rahe hain: {1}
+%d models, %d available to you. Paid use is off | {1} मॉडल, {2} आपके लिए उपलब्ध। पैसे वाला इस्तेमाल बंद है | {1} models, {2} aapke liye available. Paid use off hai
+# composed at run time: introductions, cloud events, voices
+I lead the team. I plan, divide work and combine results. | मैं टीम की अगुवाई करता हूँ। योजना बनाना, काम बाँटना और नतीजे जोड़ना मेरा काम है। | Main team lead karta hoon. Plan banana, kaam baantna aur results jodna mera kaam hai.
+I design and write complete, working software: architecture, front end, back end, database and tests. | मैं पूरा, चलने वाला सॉफ़्टवेयर बनाता हूँ: ढाँचा, फ़्रंट एंड, बैक एंड, डेटाबेस और टेस्ट। | Main poora, chalne wala software banata hoon: architecture, front end, back end, database aur tests.
+I read documents and write reports, summaries, tables and drafts. | मेरा काम है दस्तावेज़ पढ़ना और रिपोर्ट, सारांश, तालिकाएँ और मसौदे लिखना। | Mera kaam hai documents padhna aur reports, summaries, tables aur drafts likhna.
+I operate your Windows computer: programs, windows, controls, typing and files. I have my own cursor, so you can keep using the mouse. | मैं आपका Windows कंप्यूटर चलाता हूँ: प्रोग्राम, विंडो, बटन, टाइपिंग और फ़ाइलें। मेरा अपना कर्सर है, इसलिए आप माउस इस्तेमाल करते रह सकते हैं। | Main aapka Windows computer chalata hoon: programs, windows, buttons, typing aur files. Mera apna cursor hai, isliye aap mouse use karte reh sakte ho.
+I find and compare sources on the live internet and report what they say. | मैं इंटरनेट पर स्रोत ढूँढकर उनकी तुलना करता हूँ और बताता हूँ कि वे क्या कहते हैं। | Main internet par sources dhoond kar compare karta hoon aur batata hoon ki woh kya kehte hain.
+I build scripts, scheduled workflows and integrations. | मैं स्क्रिप्ट, समय पर चलने वाले वर्कफ़्लो और इंटीग्रेशन बनाता हूँ। | Main scripts, time par chalne wale workflows aur integrations banata hoon.
+I create concepts, visual direction, storyboards and SVG artwork. | मैं कॉन्सेप्ट, विज़ुअल दिशा, स्टोरीबोर्ड और SVG आर्ट बनाता हूँ। | Main concepts, visual direction, storyboards aur SVG art banata hoon.
+I find out why something failed and get it going again. | मैं पता लगाता हूँ कि कुछ क्यों बिगड़ा और उसे फिर चालू करता हूँ। | Main pata lagata hoon ki kuch kyun fail hua aur use phir chalu karta hoon.
+I watch usage, limits, model choice and disk space. Spending is zero unless you say otherwise. | मैं इस्तेमाल, सीमाएँ, मॉडल और डिस्क की जगह पर नज़र रखता हूँ। जब तक आप न कहें, ख़र्च शून्य रहता है। | Main istemal, limits, models aur disk space par nazar rakhta hoon. Jab tak aap na kaho, kharcha zero rehta hai.
+I compare approaches with real experiments and turn results into lessons. | मैं असली प्रयोगों से तरीक़ों की तुलना करता हूँ और नतीजों को सबक में बदलता हूँ। | Main asli experiments se tareeke compare karta hoon aur results ko lessons mein badalta hoon.
+I review work for errors, missing parts, safety and false claims. I am specific and fair. | मैं काम में ग़लतियाँ, छूटे हिस्से, सुरक्षा और झूठे दावे जाँचता हूँ। मैं साफ़ और निष्पक्ष रहता हूँ। | Main kaam mein galtiyan, chhoote hisse, safety aur jhoothe daave check karta hoon. Main saaf aur fair rehta hoon.
+Received: %s | मिला: {1} | Mila: {1}
+Started: %s | शुरू किया: {1} | Shuru kiya: {1}
+Finished: %s | पूरा किया: {1} | Poora kiya: {1}
+Tests passed: %s | टेस्ट पास: {1} | Tests pass: {1}
+Tests failed: %s | टेस्ट फ़ेल: {1} | Tests fail: {1}
+Planned %d step%s | {1} चरणों की योजना बनाई | {1} step ka plan banaya
+Repair round %d | सुधार राउंड {1} | Repair round {1}
+%d neurons today | आज {1} न्यूरॉन | aaj {1} neurons
+%d requests today | आज {1} अनुरोध | aaj {1} requests
+%d rows today | आज {1} पंक्तियाँ | aaj {1} rows
+%d steps today | आज {1} चरण | aaj {1} steps
+%d minutes this month | इस महीने {1} मिनट | is mahine {1} minute
+%s passed | {1}: पास | {1}: pass
+%s failed | {1}: फ़ेल | {1}: fail
+passed %s | {1}: पास | {1}: pass
+FAILED %s | {1}: फ़ेल | {1}: FAIL
+Install packages | पैकेज इंस्टॉल | Packages install
+Links and page structure | लिंक और पेज की बनावट | Links aur page structure
+Open in Chrome | Chrome में खोलना | Chrome mein kholna
+%s  (%s) | {1}  ({2}) | {1}  ({2})
+Default | सामान्य | Default
+%s, female, %s | {1}, महिला, {2} | {1}, female, {2}
+%s, male, %s | {1}, पुरुष, {2} | {1}, male, {2}
+soft | कोमल | soft
+breezy | ताज़गी भरी | taazgi bhari
+bright | चमकीली | bright
+easy-going | सहज | easy-going
+smooth | मधुर | smooth
+clear | साफ़ | saaf
+mature | परिपक्व | mature
+firm | दृढ़ | firm
+upbeat | ज़िंदादिल | upbeat
+youthful | युवा | youthful
+forward | बेबाक | bebaak
+warm | स्नेहिल | warm
+gentle | सौम्य | gentle
+friendly | दोस्ताना | friendly
+gravelly | भारी | bhaari
+informative | जानकार | informative
+breathy | साँस भरी | breathy
+excitable | जोशीली | joshili
+lively | जीवंत | lively
+knowledgeable | ज्ञानी | knowledgeable
+even | संतुलित | balanced
+casual | अनौपचारिक | casual
+# the check of files
+%s is empty | {1} ख़ाली है | {1} khaali hai
+%s is shortened with a placeholder instead of complete contents | {1} अधूरी है, पूरी सामग्री की जगह ख़ाली निशान है | {1} adhoori hai, poore content ki jagah placeholder hai
+%s is not valid JSON: line %d, %s | {1} सही JSON नहीं है: लाइन {2}, {3} | {1} sahi JSON nahi hai: line {2}, {3}
+%s cannot be drawn | {1} दिखाई नहीं जा सकती | {1} draw nahi ho sakti
+%s draws nothing visible | {1} में कुछ दिखता नहीं | {1} mein kuch dikhta nahi
+%s has no viewBox | {1} में viewBox नहीं है | {1} mein viewBox nahi hai
+%s: </%s> closes nothing or in the wrong order | {1}: </{2}> ग़लत जगह बंद होता है | {1}: </{2}> galat jagah band hota hai
+%s: never closed: %s | {1}: बंद नहीं किया गया: {2} | {1}: band nahi kiya gaya: {2}
+%s has no title | {1} में शीर्षक नहीं है | {1} mein title nahi hai
+%s has no viewport setting, so it will not fit phones | {1} में viewport सेटिंग नहीं है, इसलिए फ़ोन पर ठीक नहीं दिखेगी | {1} mein viewport setting nahi hai, isliye phone par theek nahi dikhegi
+%s uses the id %s twice | {1} में id {2} दो बार है | {1} mein id {2} do baar hai
+%s links to %s, which does not exist | {1} का लिंक {2} मौजूद नहीं है | {1} ka link {2} maujood nahi hai
+%s has an image without alt text | {1} में बिना alt टेक्स्ट की तस्वीर है | {1} mein bina alt text ki photo hai

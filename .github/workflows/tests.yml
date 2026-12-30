@@ -1,0 +1,30 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Get Godot
+        run: |
+          curl -sSfL -o godot.zip https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip
+          mkdir -p "$RUNNER_TEMP/godot" && unzip -q godot.zip -d "$RUNNER_TEMP/godot" && rm godot.zip
+          echo "GODOT=$(cygpath -m "$RUNNER_TEMP")/godot/Godot_v4.8-stable_win64_console.exe" >> "$GITHUB_ENV"
+      - name: Cloud engine packages
+        run: cd cloud && npm ci --no-audit --no-fund
+      - name: Import pictures and sounds
+        run: '"$GODOT" --headless --path game --import > /dev/null 2>&1 || true'
+      - name: Every check
+        run: bash tools/test.sh

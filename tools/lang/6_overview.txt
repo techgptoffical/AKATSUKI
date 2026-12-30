@@ -1,0 +1,23 @@
+# who does what, and what changed in 2.3
+Starting | शुरू हो रहा है | Shuru ho raha hai
+Waiting for your OK | आपकी हाँ का इंतज़ार | Aapki haan ka intezaar
+Plans the work and shares it out | काम की योजना बनाना और बाँटना | Kaam ka plan banana aur baantna
+No connection | कनेक्शन नहीं है | Connection nahi hai
+Nobody is busy | अभी कोई काम नहीं चल रहा | Abhi koi kaam nahi chal raha
+%s is working | {1} काम कर रहे हैं | {1} kaam kar rahe hain
+%d%% done | {1}% पूरा | {1}% poora
+%d of %d jobs done | {2} में से {1} काम पूरे | {2} mein se {1} kaam poore
+Overview | एक नज़र में | Ek nazar mein
+Nobody is busy right now. Give an order, and you see here who does it. | अभी कोई व्यस्त नहीं है। आदेश दें, और यहाँ दिखेगा कि कौन कर रहा है। | Abhi koi busy nahi hai. Order do, aur yahan dikhega ki kaun kar raha hai.
+Finished | पूरे हुए काम | Poore hue kaam
+Repairing | सुधार रहे हैं | Theek kar rahe hain
+Waiting for their turn | बारी का इंतज़ार | Baari ka intezaar
+%s, %d min | {1}, {2} मिनट | {1}, {2} min
+%s has stopped. | {1} रुक गए। | {1} ruk gaye.
+Everything is stopped. A paused mission can be continued. | सब रुक गया है। रुका हुआ मिशन फिर से चलाया जा सकता है। | Sab ruk gaya hai. Ruka hua mission phir se chalaya ja sakta hai.
+The app had stopped answering and was started again. Open Missions to continue your work. | ऐप अटक गया था और दोबारा खोला गया है। काम आगे बढ़ाने के लिए मिशन खोलें। | App atak gaya tha aur dobara khola gaya hai. Kaam aage badhane ke liye Missions kholo.
+Waiting %s for a free AI | मुफ़्त AI के लिए {1} इंतज़ार | Free AI ke liye {1} intezaar
+Opening %s on YouTube | YouTube पर {1} खोल रहे हैं | YouTube par {1} khol rahe hain
+Opened %s on YouTube | YouTube पर {1} खोल दिया | YouTube par {1} khol diya
+Opened the YouTube search for %s. No channel or video matched the name closely | {1} के लिए YouTube की खोज खोली। इस नाम का कोई चैनल या वीडियो साफ़ नहीं मिला | {1} ke liye YouTube search khola. Is naam ka koi channel ya video saaf nahi mila
+Sound and playback | आवाज़ और प्लेबैक | Awaaz aur playback

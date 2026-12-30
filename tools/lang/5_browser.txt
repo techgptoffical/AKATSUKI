@@ -1,0 +1,43 @@
+Show the changed lines on GitHub | बदली हुई लाइनें GitHub पर देखें | Badli hui lines GitHub par dekhein
+Browser | ब्राउज़र | Browser
+Your hands | आपके हाथ में | Aapke haath mein
+You control this browser now. The agent waits, at most three minutes. | अब यह ब्राउज़र आप चला रहे हैं। एजेंट रुका है, ज़्यादा से ज़्यादा तीन मिनट। | Ab yeh browser aap chala rahe hain. Agent ruka hai, zyada se zyada teen minute.
+This is the agent's own browser in your Cloudflare account, as it is right now. | यह आपके Cloudflare खाते में एजेंट का अपना ब्राउज़र है, जैसा इस पल दिख रहा है। | Yeh aapke Cloudflare account mein agent ka apna browser hai, jaisa is pal dikh raha hai.
+Give it back | वापस दें | Wapas dein
+Take over | नियंत्रण लें | Control lein
+Open this live view in your own browser | यह लाइव तस्वीर अपने ब्राउज़र में खोलें | Yeh live view apne browser mein kholein
+The browser could not be taken over. It may have been closed already. | ब्राउज़र का नियंत्रण नहीं मिल सका। शायद वह पहले ही बंद हो चुका है। | Browser ka control nahi mil saka. Shayad woh pehle hi band ho chuka hai.
+No agent has used a browser in this session. Cloud missions open one when reading a page is not enough. It is a real Chrome in your own Cloudflare account, free for about ten minutes a day. | इस सत्र में किसी एजेंट ने ब्राउज़र नहीं चलाया। जब पेज पढ़ना काफ़ी न हो, तब क्लाउड मिशन ब्राउज़र खोलते हैं। यह आपके अपने Cloudflare खाते में असली Chrome है, रोज़ क़रीब दस मिनट मुफ़्त। | Is session mein kisi agent ne browser nahi chalaya. Jab page padhna kaafi na ho, tab cloud mission browser kholte hain. Yeh aapke apne Cloudflare account mein asli Chrome hai, roz kareeb das minute free.
+Browsers in the cloud belong to cloud missions. On this PC an agent uses your own screen, where you see it yourself. | क्लाउड का ब्राउज़र सिर्फ़ क्लाउड मिशन में होता है। इस पीसी पर एजेंट आपकी अपनी स्क्रीन चलाता है, जिसे आप ख़ुद देख सकते हैं। | Cloud ka browser sirf cloud mission mein hota hai. Is PC par agent aapki apni screen chalata hai, jise aap khud dekh sakte hain.
+Recorded steps | रिकॉर्ड किए गए चरण | Record kiye gaye step
+%d picture%s | {1} तस्वीरें | {1} pictures
+The pictures could not be loaded. | तस्वीरें लोड नहीं हो सकीं। | Pictures load nahi ho sakin.
+A real Chrome in your own account. You can watch it live and take it over. It closes when a step ends, after 90 quiet seconds, or after 4 minutes. | आपके अपने खाते में असली Chrome। आप इसे लाइव देख सकते हैं और इसका नियंत्रण ले सकते हैं। चरण पूरा होने पर, 90 सेकंड ख़ाली रहने पर या 4 मिनट बाद यह बंद हो जाता है। | Aapke apne account mein asli Chrome. Aap ise live dekh sakte hain aur iska control le sakte hain. Step poora hone par, 90 second khaali rehne par ya 4 minute baad yeh band ho jata hai.
+Needs the engine update | इंजन अपडेट चाहिए | Engine update chahiye
+%d of %d seconds left today | आज {2} में से {1} सेकंड बाक़ी | Aaj {2} mein se {1} second baaki
+Cloud browser | क्लाउड ब्राउज़र | Cloud browser
+seconds | सेकंड | second
+This version of the app brings a newer cloud engine: agents can use a real browser, and you can watch it. Missions and settings stay. | ऐप के इस संस्करण में क्लाउड का नया इंजन है: एजेंट असली ब्राउज़र चला सकते हैं और आप उसे देख सकते हैं। मिशन और सेटिंग्स बनी रहेंगी। | App ke is version mein cloud ka naya engine hai: agent asli browser chala sakte hain aur aap use dekh sakte hain. Mission aur settings bani rahenge.
+Update the engine | इंजन अपडेट करें | Engine update karein
+Show the steps again | चरण फिर दिखाएँ | Step phir dikhayein
+Show only the browser | सिर्फ़ ब्राउज़र दिखाएँ | Sirf browser dikhayein
+# composed at run time
+searched: %s | खोजा: {1} | Dhoonda: {1}
+read: %s | पढ़ा: {1} | Padha: {1}
+looked at the files | फ़ाइलें देखीं | Files dekhin
+looked at the files: %s | फ़ाइलें देखीं: {1} | Files dekhin: {1}
+remembered: %s | याद रखा: {1} | Yaad rakha: {1}
+opened: %s | खोला: {1} | Khola: {1}
+followed a link: %s | लिंक खोला: {1} | Link khola: {1}
+scrolled: down | नीचे स्क्रॉल किया | Neeche scroll kiya
+scrolled: up | ऊपर स्क्रॉल किया | Upar scroll kiya
+looked again | फिर देखा | Phir dekha
+browser: opened a browser in the cloud | क्लाउड में ब्राउज़र खोला | Cloud mein browser khola
+browser: you took over the browser | आपने ब्राउज़र का नियंत्रण लिया | Aapne browser ka control liya
+browser: you gave the browser back | आपने ब्राउज़र वापस दिया | Aapne browser wapas diya
+%s seconds today | आज {1} सेकंड | aaj {1} second
+Install packages passed | पैकेज इंस्टॉल: पास | Packages install: pass
+Install packages FAILED | पैकेज इंस्टॉल: फ़ेल | Packages install: fail
+Links and page structure passed | लिंक और पेज की बनावट: पास | Links aur page ki banawat: pass
+Open in Chrome passed | Chrome में खुला: पास | Chrome mein khula: pass
+%s. The key works %d more days | {1}। चाबी अभी {2} दिन और चलेगी | {1}. Key abhi {2} din aur chalegi

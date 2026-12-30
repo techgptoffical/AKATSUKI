@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Builds the desktop helper with the C# compiler that is part of Windows. Output: build/helper/AkatsukiHelper.exe
+set -e -o pipefail
+cd "$(dirname "$0")/../.."; mkdir -p build/helper; F='C:\Windows\Microsoft.NET\Framework64\v4.0.30319'; M='C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0\Windows.winmd'   # Windows SDK, only needed to build
+MSYS2_ARG_CONV_EXCL='*' /c/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe /nologo /utf8output /codepage:65001 /optimize+ /platform:x64 /target:winexe "/out:build\\helper\\AkatsukiHelper.exe" "/win32icon:game\\icon.ico" "/lib:$F,$F\\WPF" /r:System.Web.Extensions.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /r:System.Speech.dll /r:UIAutomationClient.dll /r:UIAutomationTypes.dll /r:WindowsBase.dll /r:Microsoft.VisualBasic.dll /r:Microsoft.CSharp.dll /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /r:System.Runtime.WindowsRuntime.dll /r:System.Runtime.dll "/r:$M" 'tools\helper\Helper.cs' "$@" && echo HELPER ok

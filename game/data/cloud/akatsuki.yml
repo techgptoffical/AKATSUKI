@@ -1,0 +1,26 @@
+# Written by AKATSUKI. Builds and tests the agents' work on a clean GitHub machine. It holds no keys and cannot change the repository.
+name: AKATSUKI check
+on:
+  push:
+    branches: ['akatsuki/**']
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Install, build, test and photograph
+        run: bash .github/akatsuki/check.sh
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: akatsuki-report
+          path: akatsuki-out
+          retention-days: 7

@@ -1,0 +1,17 @@
+{"checked": "2026-12-27", "providers": [
+ {"id": "gemini", "name": "Google Gemini Live", "url": "wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent",
+  "models": ["gemini-4-live", "gemini-live-1"], "in": 16000, "out": 24000,
+  "agents": {"engineering": "Iapetus", "knowledge": "Despina", "desktop": "Algieba", "research": "Algenib", "automation": "Schedar", "creative": "Puck", "recovery": "Fenrir", "resources": "Orus", "command": "Alnilam", "evolution": "Enceladus", "oversight": "Charon"},
+  "voices": {"Achernar": ["f", "Soft"], "Achird": ["m", "Friendly"], "Algenib": ["m", "Gravelly"], "Algieba": ["m", "Smooth"], "Alnilam": ["m", "Firm"], "Aoede": ["f", "Breezy"], "Autonoe": ["f", "Bright"], "Callirrhoe": ["f", "Easy-going"], "Charon": ["m", "Informative"], "Despina": ["f", "Smooth"], "Enceladus": ["m", "Breathy"], "Erinome": ["f", "Clear"], "Fenrir": ["m", "Excitable"], "Gacrux": ["f", "Mature"], "Iapetus": ["m", "Clear"], "Kore": ["f", "Firm"], "Laomedeia": ["f", "Upbeat"], "Leda": ["f", "Youthful"], "Orus": ["m", "Firm"], "Puck": ["m", "Upbeat"], "Pulcherrima": ["f", "Forward"], "Rasalgethi": ["m", "Informative"], "Sadachbia": ["m", "Lively"], "Sadaltager": ["m", "Knowledgeable"], "Schedar": ["m", "Even"], "Sulafat": ["f", "Warm"], "Umbriel": ["m", "Easy-going"], "Vindemiatrix": ["f", "Gentle"], "Zephyr": ["f", "Bright"], "Zubenelgenubi": ["m", "Casual"]}}],
+ "manner": {
+  "engineering": "Speak seriously and thoughtfully, at a measured pace, like someone who has thought it through.",
+  "knowledge": "Speak as an elegant, self-assured adult woman: warm, graceful and unhurried.",
+  "desktop": "Speak calmly and quietly, composed and confident. Few words.",
+  "research": "Speak in a deep, relaxed and confident way.",
+  "automation": "Speak precisely and with reserve. No filler words.",
+  "creative": "Speak with energy and enthusiasm, expressive and quick.",
+  "recovery": "Speak boldly and lively, direct and a little brash.",
+  "resources": "Speak maturely and practically, dry and matter-of-fact.",
+  "command": "Speak strategically and with authority, clear and steady.",
+  "evolution": "Speak slowly and softly, intelligent and slightly mysterious.",
+  "oversight": "Speak in a deep, controlled and even way, with weight on each word."}}

@@ -1,0 +1,207 @@
+AI providers | AI सेवाएँ | AI services
+Agents and models | एजेंट और मॉडल | Agents aur models
+Usage | इस्तेमाल | Istemal
+Voice | आवाज़ | Awaaz
+Sound | साउंड | Sound
+Permissions | अनुमतियाँ | Permissions
+House | घर | Ghar
+Workflows | वर्कफ़्लो | Workflows
+Display and about | डिस्प्ले और जानकारी | Display aur jaankari
+Language | भाषा | Bhasha
+Keys are encrypted by Windows for your account and are sent only to the provider they belong to. | कुंजियाँ Windows आपके अकाउंट के लिए एन्क्रिप्ट करता है, और वे सिर्फ़ अपनी सेवा को भेजी जाती हैं। | Keys ko Windows aapke account ke liye encrypt karta hai, aur woh sirf apni service ko bheji jaati hain.
+Closed | बंद हो चुकी | Band ho chuki
+Connected | जुड़ा है | Juda hai
+Testing | जाँच हो रही है | Test ho raha hai
+Needs attention | ध्यान चाहिए | Dhyaan chahiye
+Switched off | बंद है | Band hai
+Connect one or more. Free models are always used first, the next provider takes over when a limit is reached, and nothing that costs money is ever used unless you allow it for that provider. | एक या ज़्यादा जोड़ें। हमेशा पहले मुफ़्त मॉडल इस्तेमाल होते हैं, सीमा पूरी होने पर अगली सेवा सँभालती है, और पैसे वाली कोई चीज़ तब तक इस्तेमाल नहीं होती जब तक आप उस सेवा के लिए अनुमति न दें। | Ek ya zyada jodo. Hamesha pehle free models use hote hain, limit poori hone par agli service sambhalti hai, aur paise wali koi cheez tab tak use nahi hoti jab tak aap us service ke liye allow na karo.
+Start free, without a key | मुफ़्त में शुरू करें, बिना कुंजी | Free mein shuru karo, bina key
+Kilo Gateway offers free models without an account or card. Good for trying everything now. For more speed and voice, add a free Groq key later. | Kilo Gateway बिना अकाउंट या कार्ड के मुफ़्त मॉडल देता है। अभी सब कुछ आज़माने के लिए अच्छा है। ज़्यादा गति और आवाज़ के लिए बाद में मुफ़्त Groq कुंजी जोड़ें। | Kilo Gateway bina account ya card ke free models deta hai. Abhi sab try karne ke liye accha hai. Zyada speed aur awaaz ke liye baad mein free Groq key jodo.
+Start free | मुफ़्त शुरू करें | Free shuru karo
+Free tier | मुफ़्त प्लान | Free plan
+Paid | पैसे वाली | Paid
+Retired | बंद हो गई | Band ho gayi
+Free, no key | मुफ़्त, बिना कुंजी | Free, bina key
+Your own | आपकी अपनी | Aapki apni
+Control | नियंत्रण | Control
+Free offers were checked on %s. %s | मुफ़्त सुविधाएँ {1} को जाँची गई थीं। {2} | Free offers {1} ko check kiye gaye the. {2}
+Connect Kilo Gateway? | Kilo Gateway जोड़ें? | Kilo Gateway jodein?
+Only its free models are used, so it costs nothing. The services behind them may keep what you send and use it for training. Do not send private information this way. | सिर्फ़ इसके मुफ़्त मॉडल इस्तेमाल होते हैं, इसलिए कुछ ख़र्च नहीं होता। इनके पीछे की सेवाएँ आपका भेजा हुआ रख सकती हैं और ट्रेनिंग में इस्तेमाल कर सकती हैं। इस रास्ते निजी जानकारी न भेजें। | Sirf iske free models use hote hain, isliye kuch kharcha nahi hota. Inke peeche ki services aapka bheja hua rakh sakti hain aur training mein use kar sakti hain. Is raaste private jaankari mat bhejo.
+Not now | अभी नहीं | Abhi nahi
+Connect | जोड़ें | Jodo
+All providers | सभी सेवाएँ | Saari services
+Details | विवरण | Details
+Website | वेबसाइट | Website
+Get a key | कुंजी लें | Key lo
+Opens %s in your browser | आपके ब्राउज़र में {1} खुलेगा | Aapke browser mein {1} khulega
+%s If you add billing to that account, its calls can cost money and the app cannot tell. | {1} अगर आप उस अकाउंट में बिलिंग जोड़ते हैं, तो उसके इस्तेमाल पर पैसे लग सकते हैं और ऐप को पता नहीं चलेगा। | {1} Agar aap us account mein billing jodte ho, to uske use par paise lag sakte hain aur app ko pata nahi chalega.
+Address, such as https://example.com/v1 | पता, जैसे https://example.com/v1 | Address, jaise https://example.com/v1
+Use without a key | बिना कुंजी इस्तेमाल करें | Bina key use karo
+Free models only, with a limit per internet address | सिर्फ़ मुफ़्त मॉडल, हर इंटरनेट पते पर एक सीमा के साथ | Sirf free models, har internet address par ek limit ke saath
+Key saved. Paste a new one to replace it | कुंजी सेव है। बदलने के लिए नई पेस्ट करें | Key save hai. Badalne ke liye nayi paste karo
+Paste your API key | अपनी API कुंजी पेस्ट करें | Apni API key paste karo
+Save and test | सेव करके जाँचें | Save karke test karo
+Test again | फिर जाँचें | Phir test karo
+Remove key | कुंजी हटाएँ | Key hatao
+Earlier | पहले | Pehle
+Use this provider before others | इस सेवा को दूसरों से पहले इस्तेमाल करें | Is service ko doosron se pehle use karo
+Later | बाद में | Baad mein
+Use this provider after others | इस सेवा को दूसरों के बाद इस्तेमाल करें | Is service ko doosron ke baad use karo
+Use this provider | यह सेवा इस्तेमाल करें | Yeh service use karo
+Allow paid models | पैसे वाले मॉडल की अनुमति | Paid models allow karo
+Off unless you decide otherwise. The provider can then charge your account. | जब तक आप न चाहें, बंद रहता है। चालू करने पर सेवा आपके अकाउंट से पैसे ले सकती है। | Jab tak aap na chaho, off rehta hai. On karne par service aapke account se paise le sakti hai.
+%d models available to you | आपके लिए {1} मॉडल उपलब्ध | Aapke liye {1} models available
+Images | तस्वीरें | Photos
+Speech | बोली | Speech
+Free | मुफ़्त | Free
+The address must start with https:// | पता https:// से शुरू होना चाहिए | Address https:// se shuru hona chahiye
+Enter the key again for the new address, so the old one is not sent there. | नए पते के लिए कुंजी फिर से डालें, ताकि पुरानी वहाँ न भेजी जाए। | Naye address ke liye key phir se daalo, taaki purani wahan na bheji jaye.
+Paste a key first. | पहले कुंजी पेस्ट करें। | Pehle key paste karo.
+Allow paid models? | पैसे वाले मॉडल की अनुमति दें? | Paid models allow karein?
+%s can then charge your account. This app cannot see or limit those charges, so set a spending limit on the provider's own site first. | इसके बाद {1} आपके अकाउंट से पैसे ले सकता है। यह ऐप वे ख़र्च न देख सकता है न रोक सकता है, इसलिए पहले उस सेवा की साइट पर ख़र्च की सीमा तय करें। | Iske baad {1} aapke account se paise le sakta hai. Yeh app woh kharche na dekh sakta hai na rok sakta hai, isliye pehle us service ki site par spending limit set karo.
+Keep free only | सिर्फ़ मुफ़्त रखें | Sirf free rakho
+Automatic picks the best free model for each agent's kind of work and changes provider when a limit is reached. A model you choose is tried first. | ऑटोमैटिक हर एजेंट के काम के हिसाब से सबसे अच्छा मुफ़्त मॉडल चुनता है और सीमा पूरी होने पर सेवा बदल देता है। आपका चुना हुआ मॉडल पहले आज़माया जाता है। | Automatic har agent ke kaam ke hisaab se sabse accha free model chunta hai aur limit poori hone par service badal deta hai. Aapka chuna hua model pehle try hota hai.
+Automatic | ऑटोमैटिक | Automatic
+Coding | कोडिंग | Coding
+Reasoning | सोच-विचार | Reasoning
+Writing | लेखन | Likhna
+Quick replies | तेज़ जवाब | Tez jawaab
+Usage today | आज का इस्तेमाल | Aaj ka istemal
+Counted by this app since midnight UTC. Limits appear when the provider reports them. Spending: 0, paid use is %s. | इस ऐप ने आधी रात UTC से गिना है। सीमाएँ तब दिखती हैं जब सेवा बताती है। ख़र्च: 0, पैसे वाला इस्तेमाल {1}। | Is app ne aadhi raat UTC se gina hai. Limits tab dikhti hain jab service batati hai. Kharcha: 0, paid use {1}.
+off everywhere | हर जगह बंद है | har jagah off hai
+allowed for some providers | कुछ सेवाओं के लिए चालू है | kuch services ke liye on hai
+%d requests left | {1} अनुरोध बाक़ी | {1} requests baaki
+Limit not reported | सीमा नहीं बताई गई | Limit nahi batayi gayi
+Limit reached, back in %s | सीमा पूरी, {1} में फिर चालू | Limit poori, {1} mein wapas
+%d requests    %s in    %s out | {1} अनुरोध    {2} भेजे    {3} मिले | {1} requests    {2} bheje    {3} mile
+No provider is connected yet. | अभी कोई सेवा जुड़ी नहीं है। | Abhi koi service judi nahi hai.
+Press the microphone or Ctrl+Space and speak in English, Hindi or Hinglish. Say a name first to choose the agent: “%s, open YouTube”. | माइक या Ctrl+Space दबाएँ और हिंदी, अंग्रेज़ी या हिंग्लिश में बोलें। एजेंट चुनने के लिए पहले नाम लें: “{1}, YouTube खोलो”। | Mic ya Ctrl+Space dabao aur Hindi, English ya Hinglish mein bolo. Agent chunne ke liye pehle naam lo: “{1}, YouTube kholo”.
+Not connected. Groq is free and the fastest for speech. | जुड़ा नहीं है। बोली के लिए Groq मुफ़्त और सबसे तेज़ है। | Juda nahi hai. Bolne ke liye Groq free aur sabse tez hai.
+Microphone | माइक | Mic
+Recording starts only when you ask for it | रिकॉर्डिंग सिर्फ़ आपके कहने पर शुरू होती है | Recording sirf aapke kehne par shuru hoti hai
+Test | जाँचें | Test
+Speak and watch the level. What you say is treated as a normal message. | बोलें और स्तर देखें। आप जो कहेंगे वह सामान्य संदेश माना जाएगा। | Bolo aur level dekho. Jo bologe woh normal message maana jayega.
+Stop | बंद करें | Band karo
+Speak | बोलें | Bolo
+Without live voice | लाइव आवाज़ के बिना | Live awaaz ke bina
+Used when no live service is connected or you switched it off. Speech becomes text first, and Windows reads the answers. | तब इस्तेमाल होता है जब कोई लाइव सेवा जुड़ी न हो या आपने उसे बंद किया हो। बोली पहले टेक्स्ट बनती है और Windows जवाब पढ़ता है। | Tab use hota hai jab koi live service judi na ho ya aapne use off kiya ho. Boli pehle text banti hai aur Windows jawaab padhta hai.
+Speech recognition | बोली की पहचान | Boli ki pehchaan
+Providers | सेवाएँ | Services
+Read answers aloud | जवाब पढ़कर सुनाएँ | Jawaab padh kar sunao
+When I speak | जब मैं बोलूँ | Jab main bolun
+Always | हमेशा | Hamesha
+Never | कभी नहीं | Kabhi nahi
+Keep the conversation going | बातचीत जारी रखें | Baatcheet jaari rakho
+Listens again after an answer to something you said | आपकी बात का जवाब देने के बाद फिर सुनता है | Aapki baat ka jawaab dene ke baad phir sunta hai
+Wake by name | नाम से जगाएँ | Naam se jagao
+Say “Hey %s”. Windows listens on this PC only, nothing is recorded or sent until a name is heard. Works best in English. | “Hey {1}” कहें। Windows सिर्फ़ इसी PC पर सुनता है, नाम सुनने तक न कुछ रिकॉर्ड होता है न भेजा जाता है। अंग्रेज़ी में सबसे अच्छा काम करता है। | “Hey {1}” bolo. Windows sirf isi PC par sunta hai, naam sunne tak na kuch record hota hai na bheja jaata hai. English mein sabse accha kaam karta hai.
+Live conversation | लाइव बातचीत | Live baatcheet
+Talk with an agent as on the phone: speak over them, change the language in the middle, and let them work while you go on talking. | एजेंट से फ़ोन की तरह बात करें: बीच में टोकें, बीच में भाषा बदलें, और बात जारी रखते हुए उनसे काम करवाएँ। | Agent se phone ki tarah baat karo: beech mein toko, beech mein bhasha badlo, aur baat karte karte unse kaam karwao.
+Ready. Free within Google's limits | तैयार। Google की सीमा तक मुफ़्त | Taiyaar. Google ki limit tak free
+Connected, but resting until the free allowance is back | जुड़ा है, पर मुफ़्त सीमा लौटने तक रुका है | Juda hai, par free limit wapas aane tak ruka hai
+Needs a free Google Gemini key | मुफ़्त Google Gemini कुंजी चाहिए | Free Google Gemini key chahiye
+%s. Your voice is streamed to Google while you talk. On the free plan Google may use it to improve its products. | {1}। बात करते समय आपकी आवाज़ Google को भेजी जाती है। मुफ़्त प्लान में Google इसे अपने उत्पाद सुधारने में इस्तेमाल कर सकता है। | {1}. Baat karte waqt aapki awaaz Google ko jaati hai. Free plan mein Google ise apne products behtar karne mein use kar sakta hai.
+Accent | उच्चारण | Accent
+Agents always answer in the language you speak. This only sets how their voice sounds. | एजेंट हमेशा उसी भाषा में जवाब देते हैं जिसमें आप बोलते हैं। इससे सिर्फ़ आवाज़ का लहजा तय होता है। | Agents hamesha usi bhasha mein jawaab dete hain jisme aap bolte ho. Isse sirf awaaz ka lehja tay hota hai.
+Indian | भारतीय | Indian
+American | अमेरिकी | American
+British | ब्रिटिश | British
+I listen with | मैं इससे सुनता हूँ | Main isse sunta hoon
+With loudspeakers, speak a little louder to interrupt, so agents do not hear themselves | स्पीकर हो तो टोकने के लिए थोड़ा ज़ोर से बोलें, ताकि एजेंट अपनी ही आवाज़ न सुनें | Speaker ho to tokne ke liye thoda zor se bolo, taaki agents apni hi awaaz na sunein
+Loudspeakers | स्पीकर | Speakers
+Headphones | हेडफ़ोन | Headphones
+Keep transcripts | लिखित बातचीत रखें | Likhi hui baatcheet rakho
+Writes what was said into that agent's conversation, on this PC | जो कहा गया उसे इस PC पर उसी एजेंट की बातचीत में लिखता है | Jo bola gaya use isi PC par us agent ki baatcheet mein likhta hai
+Voices | आवाज़ें | Awaazein
+Every agent has their own. All of them are voices Google offers for this service. | हर एजेंट की अपनी आवाज़ है। ये सभी आवाज़ें Google इस सेवा के लिए देता है। | Har agent ki apni awaaz hai. Yeh saari awaazein Google is service ke liye deta hai.
+Hear this voice | यह आवाज़ सुनें | Yeh awaaz suno
+Live voice is switched off. | लाइव आवाज़ बंद है। | Live awaaz band hai.
+Quiet by default: only short sounds for a mission starting or finishing, a question for you, and the microphone. | सामान्य रूप से शांत: सिर्फ़ मिशन शुरू या पूरा होने, आपसे सवाल और माइक के लिए छोटी आवाज़ें। | Normal mein shaant: sirf mission shuru ya khatam hone, aapse sawaal aur mic ke liye chhoti awaazein.
+Mute everything | सब आवाज़ बंद करें | Sab awaaz band karo
+Interface sounds | इंटरफ़ेस की आवाज़ें | Interface ki awaazein
+Mission, questions and microphone | मिशन, सवाल और माइक | Mission, sawaal aur mic
+Agent voices | एजेंटों की आवाज़ | Agents ki awaaz
+How loudly answers are read | जवाब कितनी तेज़ पढ़े जाएँ | Jawaab kitni tez padhe jayein
+Room ambience | कमरे का माहौल | Kamre ka mahaul
+Off by default | शुरू में बंद | Shuru mein band
+Weather | मौसम | Mausam
+Heard only while it rains outside the house. Off by default | सिर्फ़ तब सुनाई देता है जब घर के बाहर बारिश हो। शुरू में बंद | Sirf tab sunai deta hai jab ghar ke bahar baarish ho. Shuru mein band
+What agents may do on this PC. Payments and passwords are never touched. | एजेंट इस PC पर क्या कर सकते हैं। भुगतान और पासवर्ड को कभी नहीं छुआ जाता। | Agents is PC par kya kar sakte hain. Payment aur password ko kabhi nahi chhua jaata.
+How much may agents do? | एजेंट कितना कर सकते हैं? | Agents kitna kar sakte hain?
+Full access: they do what you tell them without asking first. Deleting, sending, installing and signing in still ask when you did not ask for exactly that yourself. | पूरी अनुमति: जो आप कहेंगे, बिना पूछे करेंगे। मिटाना, भेजना, इंस्टॉल करना और साइन इन करना तब भी पूछेंगे अगर आपने ठीक वही नहीं कहा था। | Full access: jo aap kahoge, bina pooche karenge. Delete, send, install aur sign in tab bhi poochenge agar aapne theek wahi nahi bola tha.
+Ask me: one question per job before an agent uses your computer. Deleting, sending, installing and similar steps always ask. | मुझसे पूछें: कंप्यूटर इस्तेमाल करने से पहले हर काम पर एक सवाल। मिटाना, भेजना, इंस्टॉल करना और ऐसे कदम हमेशा पूछते हैं। | Mujhse poocho: computer use karne se pehle har kaam par ek sawaal. Delete, send, install aur aise steps hamesha poochte hain.
+Ask me | मुझसे पूछें | Mujhse poocho
+Full access | पूरी अनुमति | Full access
+Off | बंद | Off
+Ask | पूछें | Poocho
+Allow | अनुमति दें | Allow karo
+Open programs and websites | प्रोग्राम और वेबसाइट खोलना | Programs aur websites kholna
+Start-menu programs and https links | स्टार्ट मेन्यू के प्रोग्राम और https लिंक | Start menu ke programs aur https links
+See the screen | स्क्रीन देखना | Screen dekhna
+Reads window contents and sends that text to your connected AI service | विंडो की सामग्री पढ़कर वह टेक्स्ट आपकी जोड़ी हुई AI सेवा को भेजता है | Window ka content padh kar woh text aapki AI service ko bhejta hai
+Use mouse and keyboard | माउस और कीबोर्ड चलाना | Mouse aur keyboard chalana
+Clicks and types in other programs | दूसरे प्रोग्रामों में क्लिक और टाइप करता है | Doosre programs mein click aur type karta hai
+Change files | फ़ाइलें बदलना | Files badalna
+Creates, moves and copies in your own folders | आपके अपने फ़ोल्डरों में बनाता, ले जाता और कॉपी करता है | Aapke apne folders mein banata, move aur copy karta hai
+Read documents | दस्तावेज़ पढ़ना | Documents padhna
+Reads files you ask about and sends their text to your connected AI service | जिन फ़ाइलों के बारे में आप पूछते हैं उन्हें पढ़कर उनका टेक्स्ट आपकी AI सेवा को भेजता है | Jin files ke baare mein aap poochte ho unhe padh kar unka text aapki AI service ko bhejta hai
+Emergency stop | आपातकालीन रोक | Emergency stop
+Ctrl+Alt+Q stops everything from any program. When an agent has to borrow your own mouse or keyboard, clicking or typing yourself takes it back at once. | Ctrl+Alt+Q किसी भी प्रोग्राम से सब कुछ रोक देता है। जब एजेंट को आपका माउस या कीबोर्ड लेना पड़े, तो ख़ुद क्लिक या टाइप करते ही वह तुरंत आपको वापस मिल जाता है। | Ctrl+Alt+Q kisi bhi program se sab kuch rok deta hai. Jab agent ko aapka mouse ya keyboard lena pade, to khud click ya type karte hi woh turant aapko wapas mil jaata hai.
+Stop everything | सब कुछ रोकें | Sab kuch roko
+Daylight follows the clock of this PC. Windows, garden, lamps and characters always share the same light and weather. | दिन की रोशनी इस PC की घड़ी के हिसाब से चलती है। खिड़कियाँ, बग़ीचा, लैंप और किरदार हमेशा एक ही रोशनी और मौसम में रहते हैं। | Din ki roshni is PC ki ghadi ke hisaab se chalti hai. Khidkiyan, garden, lamps aur characters hamesha ek hi roshni aur mausam mein rehte hain.
+Time of day | दिन का समय | Din ka samay
+This PC's time | इस PC का समय | Is PC ka time
+Choose | चुनें | Chuno
+Hour | घंटा | Ghanta
+Clear | साफ़ | Saaf
+Rain | बारिश | Baarish
+Pace of life | जीवन की रफ़्तार | Life ki raftaar
+How fast the agents move about | एजेंट कितनी तेज़ी से चलते-फिरते हैं | Agents kitni tezi se chalte phirte hain
+Normal | सामान्य | Normal
+Double | दोगुनी | Double
+%s on the desktop | डेस्कटॉप पर {1} | Desktop par {1}
+Appears on your screen while working there | वहाँ काम करते समय आपकी स्क्रीन पर दिखते हैं | Wahan kaam karte waqt aapki screen par dikhte hain
+Keep on the desktop | डेस्कटॉप पर रखें | Desktop par rakho
+Stays there when no work is going on, ready to talk at any time | काम न होने पर भी वहीं रहते हैं, कभी भी बात करने को तैयार | Kaam na hone par bhi wahin rehte hain, kabhi bhi baat karne ko taiyaar
+Repeating jobs that run while AKATSUKI is open. Ask %s, for example: “Every day at 9:00, find the top technology news and summarise it.” | दोहराए जाने वाले काम जो AKATSUKI खुला रहने पर चलते हैं। {1} से कहें, जैसे: “हर दिन 9:00 बजे टेक्नोलॉजी की मुख्य ख़बरें ढूँढकर सार बताओ।” | Baar baar hone wale kaam jo AKATSUKI khula rehne par chalte hain. {1} se bolo, jaise: “Har din 9:00 baje technology ki top news dhoond kar summary do.”
+Remove | हटाएँ | Hatao
+No workflows yet. | अभी कोई वर्कफ़्लो नहीं है। | Abhi koi workflow nahi hai.
+Display | डिस्प्ले | Display
+Small effects | छोटे इफ़ेक्ट | Chhote effects
+Leaves, steam, fire and fireflies | पत्ते, भाप, आग और जुगनू | Patte, bhaap, aag aur jugnu
+Some | कुछ | Kuch
+All | सब | Sab
+Developer mode | डेवलपर मोड | Developer mode
+Shows frame rate, memory, raw events and the model behind each answer | फ़्रेम रेट, मेमोरी, कच्ची घटनाएँ और हर जवाब के पीछे का मॉडल दिखाता है | Frame rate, memory, raw events aur har jawaab ke peeche ka model dikhata hai
+Shortcuts | शॉर्टकट | Shortcuts
+Write a message | संदेश लिखें | Message likho
+Fold the sidebar | साइडबार समेटें | Sidebar band karo
+House only, full screen | सिर्फ़ घर, पूरी स्क्रीन | Sirf ghar, poori screen
+One step back | एक कदम पीछे | Ek step peeche
+About | जानकारी | Jaankari
+AKATSUKI %s. An unofficial project. Your conversations, memories and missions are stored only on this PC, and are sent only to the AI services you connect. Missions you hand to the cloud also go to your own Cloudflare and GitHub accounts. | AKATSUKI {1}. एक अनौपचारिक प्रोजेक्ट। आपकी बातचीत, यादें और मिशन सिर्फ़ इसी PC पर रखे जाते हैं और सिर्फ़ आपकी जोड़ी हुई AI सेवाओं को भेजे जाते हैं। जो मिशन आप क्लाउड को सौंपते हैं, वे आपके अपने Cloudflare और GitHub अकाउंट में भी जाते हैं। | AKATSUKI {1}. Ek unofficial project. Aapki baatcheet, yaadein aur missions sirf isi PC par rakhe jaate hain aur sirf aapki jodi hui AI services ko bheje jaate hain. Jo missions aap cloud ko dete ho, woh aapke apne Cloudflare aur GitHub account mein bhi jaate hain.
+# providers' notes
+Works without a key or account: only its free models, with a limit per internet address. Those services may keep what you send and use it for training, so do not send private information. | बिना कुंजी या अकाउंट के चलता है: सिर्फ़ इसके मुफ़्त मॉडल, हर इंटरनेट पते पर एक सीमा के साथ। ये सेवाएँ आपका भेजा हुआ रख सकती हैं और ट्रेनिंग में इस्तेमाल कर सकती हैं, इसलिए निजी जानकारी न भेजें। | Bina key ya account ke chalta hai: sirf iske free models, har internet address par ek limit ke saath. Yeh services aapka bheja hua rakh sakti hain aur training mein use kar sakti hain, isliye private jaankari mat bhejo.
+Free plan, no card. Also the best choice for voice. Over the limit it refuses instead of charging. Exact limits are in your Groq console. | मुफ़्त प्लान, कार्ड नहीं चाहिए। आवाज़ के लिए भी सबसे अच्छा। सीमा के बाद पैसे नहीं लेता, बस मना कर देता है। सटीक सीमाएँ आपके Groq कंसोल में हैं। | Free plan, card nahi chahiye. Awaaz ke liye bhi best. Limit ke baad paise nahi leta, bas mana kar deta hai. Exact limits aapke Groq console mein hain.
+Only models priced at zero are used. Free models share one daily allowance per account. | सिर्फ़ शून्य क़ीमत वाले मॉडल इस्तेमाल होते हैं। मुफ़्त मॉडल हर अकाउंट की एक दैनिक सीमा बाँटते हैं। | Sirf zero price wale models use hote hain. Free models har account ki ek daily limit share karte hain.
+Free for development and testing. Production use needs an NVIDIA licence. Your limit is shown on build.nvidia.com. | डेवलपमेंट और टेस्टिंग के लिए मुफ़्त। प्रोडक्शन के लिए NVIDIA लाइसेंस चाहिए। आपकी सीमा build.nvidia.com पर दिखती है। | Development aur testing ke liye free. Production ke liye NVIDIA licence chahiye. Aapki limit build.nvidia.com par dikhti hai.
+Free tier while billing is off on your Google project. Google may use free-tier prompts to improve its products. | जब तक आपके Google प्रोजेक्ट में बिलिंग बंद है, मुफ़्त है। Google मुफ़्त प्लान की सामग्री अपने उत्पाद सुधारने में इस्तेमाल कर सकता है। | Jab tak aapke Google project mein billing off hai, free hai. Google free plan ka content apne products behtar karne mein use kar sakta hai.
+Free Experiment plan. Needs a verified phone number, not a card. Free use may be used for training. | मुफ़्त Experiment प्लान। कार्ड नहीं, सत्यापित फ़ोन नंबर चाहिए। मुफ़्त इस्तेमाल ट्रेनिंग में काम आ सकता है। | Free Experiment plan. Card nahi, verified phone number chahiye. Free use training mein kaam aa sakta hai.
+No standing free tier. The trial credit needs a payment card. | स्थायी मुफ़्त प्लान नहीं है। ट्रायल क्रेडिट के लिए भुगतान कार्ड चाहिए। | Permanent free plan nahi hai. Trial credit ke liye payment card chahiye.
+Free accounts have no included credit. Credits must be bought, or come with PRO. | मुफ़्त अकाउंट में कोई क्रेडिट नहीं मिलता। क्रेडिट ख़रीदने पड़ते हैं या PRO के साथ आते हैं। | Free account mein koi credit nahi milta. Credits khareedne padte hain ya PRO ke saath aate hain.
+Paid API. | पैसे वाली API। | Paid API.
+Paid API, used through Anthropic's OpenAI-compatible endpoint. | पैसे वाली API, Anthropic के OpenAI-संगत पते से। | Paid API, Anthropic ke OpenAI-compatible address se.
+GitHub retired this service on 30 July 2026, so it cannot be connected. | GitHub ने यह सेवा 30 जुलाई 2026 को बंद कर दी, इसलिए इसे जोड़ा नहीं जा सकता। | GitHub ne yeh service 30 July 2026 ko band kar di, isliye ise joda nahi ja sakta.
+Custom endpoint | अपना पता | Apna address
+Any service that speaks the OpenAI chat format. The app cannot check its prices, so it counts as paid until you say otherwise. | OpenAI चैट फ़ॉर्मैट वाली कोई भी सेवा। ऐप उसकी क़ीमत नहीं जाँच सकता, इसलिए जब तक आप न कहें, उसे पैसे वाली मानता है। | OpenAI chat format wali koi bhi service. App uski price check nahi kar sakta, isliye jab tak aap na kaho, use paid maanta hai.
+# language page
+The language of the app | ऐप की भाषा | App ki bhasha
+Menus, settings, messages and what agents write by default. When you speak or write in another language, agents answer in that one. | मेन्यू, सेटिंग्स, संदेश और एजेंट सामान्य रूप से क्या लिखते हैं। अगर आप किसी और भाषा में बोलें या लिखें, तो एजेंट उसी में जवाब देते हैं। | Menu, settings, messages aur agents normally kya likhte hain. Agar aap kisi aur bhasha mein bolo ya likho, to agents usi mein jawaab dete hain.
+Like Windows | Windows जैसी | Windows jaisi
+Further languages | और भाषाएँ | Aur bhashayein
+A connected free model translates the app once, about %d short texts. It takes some minutes and uses a part of today's free allowance. A machine made these texts, so they can contain mistakes. | जुड़ा हुआ मुफ़्त मॉडल ऐप का एक बार अनुवाद करता है, लगभग {1} छोटे टेक्स्ट। इसमें कुछ मिनट लगते हैं और आज की मुफ़्त सीमा का एक हिस्सा ख़र्च होता है। ये टेक्स्ट मशीन बनाती है, इसलिए ग़लतियाँ हो सकती हैं। | Juda hua free model app ka ek baar translation karta hai, lagbhag {1} chhote texts. Isme kuch minute lagte hain aur aaj ki free limit ka ek hissa kharch hota hai. Yeh texts machine banati hai, isliye galtiyan ho sakti hain.
+Make this language | यह भाषा बनाएँ | Yeh bhasha banao
+Translating: %d of %d | अनुवाद हो रहा है: {2} में से {1} | Translation ho raha hai: {2} mein se {1}
+%s is ready. | {1} तैयार है। | {1} taiyaar hai.
+A language is being made already. | एक भाषा पहले से बन रही है। | Ek bhasha pehle se ban rahi hai.
+The model did not return usable texts. Try again later or choose another model. | मॉडल ने काम के टेक्स्ट नहीं दिए। बाद में फिर कोशिश करें या दूसरा मॉडल चुनें। | Model ne kaam ke texts nahi diye. Baad mein phir try karo ya doosra model chuno.

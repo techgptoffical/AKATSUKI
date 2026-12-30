@@ -1,0 +1,39 @@
+config_version=5
+[application]
+config/name="AKATSUKI"
+config/version="2.3.0"
+config/icon="res://icon.png"
+config/features=PackedStringArray("4.8", "Forward Plus")
+run/main_scene="res://scenes/main.tscn"
+; Windows paints new windows in this colour underneath. Anything but black shows as a grey veil round the figure on the desktop.
+boot_splash/bg_color=Color(0, 0, 0, 1)
+[debug]
+file_logging/enable_file_logging.pc=false
+[display]
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/subwindows/embed_subwindows=false
+window/per_pixel_transparency/allowed=true
+[rendering]
+anti_aliasing/quality/msaa_3d=2
+[importer_defaults]
+scene={
+"meshes/ensure_tangents": false
+}
+texture={
+"compress/mode": 0,
+"mipmaps/generate": true,
+"detect_3d/compress_to": 0,
+"svg/scale": 3.0
+}
+
+[audio]
+general/text_to_speech=true
+driver/enable_input=true
+[threading]
+; Building shaders on several threads at once damages memory in this engine version: about 3 of 10 first starts crashed. One worker: none.
+worker_pool/max_threads=1

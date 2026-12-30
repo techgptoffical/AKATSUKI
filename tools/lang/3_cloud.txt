@@ -1,0 +1,275 @@
+Now | अभी | Abhi
+Every day at this time | हर दिन इसी समय | Har din isi time
+Every week at this time | हर हफ़्ते इसी समय | Har hafte isi time
+Give the cloud a mission. It goes on when this PC is off | क्लाउड को मिशन दें। PC बंद होने पर भी चलता रहेगा | Cloud ko mission do. PC band hone par bhi chalta rahega
+Project | प्रोजेक्ट | Project
+Add a folder of this PC | इस PC का फ़ोल्डर जोड़ें | Is PC ka folder jodo
+You see the exact list before anything is uploaded | कुछ भी अपलोड होने से पहले आप पूरी सूची देखेंगे | Kuch bhi upload hone se pehle aap poori list dekhoge
+Start | शुरू करें | Shuru karo
+Your agents go on working while this PC is off. They think in your own free Cloudflare account and test their code in your own private GitHub repository. No card is needed and nothing is ever bought. | PC बंद रहने पर भी आपके एजेंट काम करते रहते हैं। वे आपके अपने मुफ़्त Cloudflare अकाउंट में सोचते हैं और आपके निजी GitHub रिपॉज़िटरी में कोड जाँचते हैं। न कार्ड चाहिए, न कभी कुछ ख़रीदा जाता है। | PC band rehne par bhi aapke agents kaam karte rehte hain. Woh aapke apne free Cloudflare account mein sochte hain aur aapke private GitHub repository mein code test karte hain. Na card chahiye, na kabhi kuch khareeda jaata hai.
+Connect Cloudflare | Cloudflare जोड़ें | Cloudflare jodo
+Free account, no card. Your agents live here | मुफ़्त अकाउंट, कार्ड नहीं। आपके एजेंट यहाँ रहते हैं | Free account, card nahi. Aapke agents yahan rehte hain
+Connect GitHub | GitHub जोड़ें | GitHub jodo
+Free account. Their code and tests go into one private repository | मुफ़्त अकाउंट। उनका कोड और टेस्ट एक निजी रिपॉज़िटरी में जाते हैं | Free account. Unka code aur tests ek private repository mein jaate hain
+Free AI | मुफ़्त AI | Free AI
+Already included with Cloudflare. You can add your own free services | Cloudflare के साथ पहले से शामिल। अपनी मुफ़्त सेवाएँ भी जोड़ सकते हैं | Cloudflare ke saath pehle se shamil. Apni free services bhi jod sakte ho
+Activate Cloud | क्लाउड चालू करें | Cloud chalu karo
+Everything else is set up for you | बाक़ी सब अपने आप सेट होता है | Baaki sab apne aap set hota hai
+What stays here: work on this computer itself, such as opening apps or clicking, needs this PC to be on. The free amounts are limited each day. When one is used up, missions wait and go on by themselves. Nothing is charged as long as these accounts have no payment card. | जो यहीं रहता है: इसी कंप्यूटर का काम, जैसे ऐप खोलना या क्लिक करना, PC चालू होने पर ही होता है। मुफ़्त सीमा हर दिन की होती है। सीमा पूरी होने पर मिशन रुकते हैं और फिर अपने आप चलते हैं। जब तक इन अकाउंट में भुगतान कार्ड नहीं है, कोई पैसा नहीं लगता। | Jo yahin rehta hai: isi computer ka kaam, jaise app kholna ya click karna, PC chalu hone par hi hota hai. Free limit har din ki hoti hai. Limit poori hone par missions rukte hain aur phir apne aap chalte hain. Jab tak in accounts mein payment card nahi hai, koi paisa nahi lagta.
+Change | बदलें | Badlo
+Open Cloudflare | Cloudflare खोलें | Cloudflare kholo
+I have no account yet | मेरा अभी अकाउंट नहीं है | Mera abhi account nahi hai
+Paste the Cloudflare key here | Cloudflare कुंजी यहाँ पेस्ट करें | Cloudflare key yahan paste karo
+The key is encrypted by Windows, stays on this PC and is sent only to Cloudflare. | कुंजी Windows एन्क्रिप्ट करता है, वह इसी PC पर रहती है और सिर्फ़ Cloudflare को भेजी जाती है। | Key ko Windows encrypt karta hai, woh isi PC par rehti hai aur sirf Cloudflare ko bheji jaati hai.
+The page opens filled in. Go to the summary | पेज भरा हुआ खुलता है। सारांश पर जाएँ | Page bhara hua khulta hai. Summary par jao
+Create the key | कुंजी बनाएँ | Key banao
+Copy it and paste it below | कॉपी करके नीचे पेस्ट करें | Copy karke neeche paste karo
+Create the private repository | निजी रिपॉज़िटरी बनाएँ | Private repository banao
+Open the key page and pick only this repository | कुंजी वाला पेज खोलें और सिर्फ़ यही रिपॉज़िटरी चुनें | Key wala page kholo aur sirf yahi repository chuno
+Create the key, copy it and paste it below | कुंजी बनाएँ, कॉपी करें और नीचे पेस्ट करें | Key banao, copy karo aur neeche paste karo
+1. Create the repository | 1. रिपॉज़िटरी बनाएँ | 1. Repository banao
+2. Create the key | 2. कुंजी बनाएँ | 2. Key banao
+Paste the GitHub key here | GitHub कुंजी यहाँ पेस्ट करें | GitHub key yahan paste karo
+If you pick only that one repository, the key works nowhere else. It ends after 90 days. It is stored encrypted here and as a secret in your own Cloudflare account, so the agents can use it while this PC is off. | अगर आप सिर्फ़ वही एक रिपॉज़िटरी चुनते हैं, तो कुंजी और कहीं काम नहीं करती। यह 90 दिन बाद ख़त्म हो जाती है। यह यहाँ एन्क्रिप्ट होकर और आपके Cloudflare अकाउंट में सीक्रेट के रूप में रखी जाती है, ताकि PC बंद होने पर भी एजेंट इसे इस्तेमाल कर सकें। | Agar aap sirf wahi ek repository chunte ho, to key aur kahin kaam nahi karti. Yeh 90 din baad khatam ho jaati hai. Yeh yahan encrypt hokar aur aapke Cloudflare account mein secret ban kar rehti hai, taaki PC band hone par bhi agents ise use kar sakein.
+Included in your free account, about 10,000 units a day | आपके मुफ़्त अकाउंट में शामिल, लगभग 10,000 यूनिट रोज़ | Aapke free account mein shamil, lagbhag 10,000 units roz
+Stores this key as a secret in your own Cloudflare account. Only free models are used | यह कुंजी आपके Cloudflare अकाउंट में सीक्रेट के रूप में रखता है। सिर्फ़ मुफ़्त मॉडल इस्तेमाल होते हैं | Yeh key aapke Cloudflare account mein secret ban kar rehti hai. Sirf free models use hote hain
+You can add free services with their own key in Settings, AI providers, and allow them here later. More services mean fewer waits. | सेटिंग्स, AI सेवाएँ में अपनी कुंजी वाली मुफ़्त सेवाएँ जोड़कर बाद में यहाँ अनुमति दे सकते हैं। ज़्यादा सेवाएँ यानी कम इंतज़ार। | Settings, AI services mein apni key wali free services jod kar baad mein yahan allow kar sakte ho. Zyada services matlab kam intezaar.
+Let the agents take their memories along | एजेंट अपनी यादें साथ ले जाएँ | Agents apni yaadein saath le jayein
+Off: only their role and the mission are sent | बंद: सिर्फ़ उनकी भूमिका और मिशन भेजे जाते हैं | Off: sirf unka role aur mission bheja jaata hai
+This creates in your accounts: a small program, a workflow and a database named “%s” in Cloudflare (%s), and the test setup inside %s. You can remove the Cloudflare part here at any time. | यह आपके अकाउंट में बनाता है: Cloudflare ({2}) में “{1}” नाम का छोटा प्रोग्राम, वर्कफ़्लो और डेटाबेस, और {3} में टेस्ट का सेटअप। Cloudflare वाला हिस्सा यहाँ से कभी भी हटा सकते हैं। | Yeh aapke accounts mein banata hai: Cloudflare ({2}) mein “{1}” naam ka chhota program, workflow aur database, aur {3} mein test ka setup. Cloudflare wala hissa yahan se kabhi bhi hata sakte ho.
+Back | वापस | Wapas
+Try again | फिर कोशिश करें | Phir try karo
+Cloudflare account | Cloudflare अकाउंट | Cloudflare account
+This key can open more than one | यह कुंजी एक से ज़्यादा खोल सकती है | Yeh key ek se zyada khol sakti hai
+Cloud Connected | क्लाउड जुड़ा है | Cloud juda hai
+Hand over and shut down | सौंपकर PC बंद करें | Saunp kar PC band karo
+Moves the open missions of this PC into the cloud, checks that they arrived, then switches the PC off | इस PC के खुले मिशन क्लाउड में भेजता है, पहुँचने की जाँच करता है, फिर PC बंद करता है | Is PC ke khule missions cloud mein bhejta hai, pahunchne ki jaanch karta hai, phir PC band karta hai
+Repair | ठीक करें | Theek karo
+Setting up | सेट हो रहा है | Set ho raha hai
+Handing over | सौंपा जा रहा है | Saunpa ja raha hai
+Removing | हटाया जा रहा है | Hataya ja raha hai
+Missions in the cloud | क्लाउड के मिशन | Cloud ke missions
+None yet. Write one below, or open a mission and choose Run in the cloud. | अभी कोई नहीं। नीचे लिखें, या कोई मिशन खोलकर क्लाउड में चलाएँ चुनें। | Abhi koi nahi. Neeche likho, ya koi mission khol kar Cloud mein chalao chuno.
+Next start %s, %s | अगली शुरुआत {1}, {2} | Agli shuruaat {1}, {2}
+every day | हर दिन | har din
+every week | हर हफ़्ते | har hafte
+once | एक बार | ek baar
+Remove this plan | यह योजना हटाएँ | Yeh plan hatao
+What the cloud did | क्लाउड ने क्या किया | Cloud ne kya kiya
+Free allowance left | बची हुई मुफ़्त सीमा | Bachi hui free limit
+%s stops at 90 percent of each free amount. Missions then wait for the next day. Spent: 0. If one of these accounts has a payment card, remove it there, because this app cannot see what else uses the account. | {1} हर मुफ़्त सीमा के 90 प्रतिशत पर रुक जाते हैं। फिर मिशन अगले दिन का इंतज़ार करते हैं। ख़र्च: 0। अगर इनमें से किसी अकाउंट में भुगतान कार्ड है तो उसे वहाँ हटा दें, क्योंकि यह ऐप नहीं देख सकता कि अकाउंट को और कौन इस्तेमाल करता है। | {1} har free limit ke 90 percent par ruk jaate hain. Phir missions agle din ka intezaar karte hain. Kharcha: 0. Agar inme se kisi account mein payment card hai to use wahan hata do, kyunki yeh app nahi dekh sakta ki account ko aur kaun use karta hai.
+Health | सेहत | Health
+Last report | पिछली रिपोर्ट | Pichhli report
+Disconnect | कनेक्शन हटाएँ | Connection hatao
+Finishing | पूरा हो रहा है | Poora ho raha hai
+%d of %d steps | {2} में से {1} चरण | {2} mein se {1} step
+found faults | ग़लतियाँ मिलीं | galtiyan mili
+Show the changes on GitHub | GitHub पर बदलाव दिखाएँ | GitHub par badlav dikhao
+Look and save | देखें और सेव करें | Dekho aur save karo
+New project | नया प्रोजेक्ट | Naya project
+Planned. It starts by itself, also when this PC is off. | योजना बन गई। यह अपने आप शुरू होगा, PC बंद होने पर भी। | Plan ban gaya. Yeh apne aap shuru hoga, PC band hone par bhi.
+Choose the project folder | प्रोजेक्ट का फ़ोल्डर चुनें | Project ka folder chuno
+Goes to your private repository: %d files, %s | आपकी निजी रिपॉज़िटरी में जाएगा: {1} फ़ाइलें, {2} | Aapki private repository mein jayega: {1} files, {2}
+Stays on this PC: %d | इसी PC पर रहेगा: {1} | Isi PC par rahega: {1}
+Upload “%s”? | “{1}” अपलोड करें? | “{1}” upload karein?
+Only you and your agents can see %s. Your folder here is not changed. Files that look like passwords or keys are left out, but check the list yourself. | {1} को सिर्फ़ आप और आपके एजेंट देख सकते हैं। यहाँ का फ़ोल्डर नहीं बदलता। पासवर्ड या कुंजी जैसी फ़ाइलें छोड़ दी जाती हैं, फिर भी सूची ख़ुद देख लें। | {1} ko sirf aap aur aapke agents dekh sakte hain. Yahan ka folder nahi badalta. Password ya key jaisi files chhod di jaati hain, phir bhi list khud dekh lo.
+Cancel | रद्द करें | Cancel karo
+Upload | अपलोड करें | Upload karo
+“%s” is in the cloud. Now write what the agents should do with it. | “{1}” क्लाउड में है। अब लिखें कि एजेंट इसके साथ क्या करें। | “{1}” cloud mein hai. Ab likho ki agents iske saath kya karein.
+Disconnect the cloud? | क्लाउड का कनेक्शन हटाएँ? | Cloud ka connection hatayein?
+Remove also deletes the program, the workflow and the database from your Cloudflare account. Missions that still run there stop, and you can continue them here. Your GitHub repository with the finished work is always kept. | “हटाएँ” चुनने पर आपके Cloudflare अकाउंट से प्रोग्राम, वर्कफ़्लो और डेटाबेस भी मिट जाते हैं। वहाँ चल रहे मिशन रुक जाते हैं और आप उन्हें यहाँ जारी रख सकते हैं। पूरे काम वाली आपकी GitHub रिपॉज़िटरी हमेशा रहती है। | “Hatao” chunne par aapke Cloudflare account se program, workflow aur database bhi delete ho jaate hain. Wahan chal rahe missions ruk jaate hain aur aap unhe yahan jaari rakh sakte ho. Poore kaam wali aapki GitHub repository hamesha rehti hai.
+Only disconnect here | सिर्फ़ यहाँ से हटाएँ | Sirf yahan se hatao
+Remove and disconnect | मिटाएँ और हटाएँ | Delete karke hatao
+%d of %d steps done here. The rest goes on in the cloud | {2} में से {1} चरण यहाँ हुए। बाक़ी क्लाउड में चलेंगे | {2} mein se {1} step yahan hue. Baaki cloud mein chalenge
+There is no open mission on this PC. %s | इस PC पर कोई खुला मिशन नहीं है। {1} | Is PC par koi khula mission nahi hai. {1}
+%d in the cloud go on without it. | क्लाउड के {1} मिशन इसके बिना चलते रहेंगे। | Cloud ke {1} missions iske bina chalte rahenge.
+Nothing runs in the cloud either. | क्लाउड में भी कुछ नहीं चल रहा। | Cloud mein bhi kuch nahi chal raha.
+Hand over to the cloud | क्लाउड को सौंपें | Cloud ko saunpo
+Goal, plan, finished files and attached text of the chosen missions are sent to your own cloud. %s | चुने हुए मिशन का लक्ष्य, योजना, तैयार फ़ाइलें और जुड़ा टेक्स्ट आपके अपने क्लाउड को भेजे जाते हैं। {1} | Chune hue missions ka goal, plan, taiyaar files aur juda text aapke apne cloud ko bheja jaata hai. {1}
+Hand over only | सिर्फ़ सौंपें | Sirf saunpo
+Estimate: about %d to %d AI answers and %d to %d test minutes. | अनुमान: लगभग {1} से {2} AI जवाब और {3} से {4} टेस्ट मिनट। | Andaza: lagbhag {1} se {2} AI jawaab aur {3} se {4} test minute.
+%s The PC stays on. | {1} PC चालू रहेगा। | {1} PC chalu rahega.
+The cloud does not show every mission yet, so the PC stays on. | क्लाउड में अभी सारे मिशन नहीं दिख रहे, इसलिए PC चालू रहेगा। | Cloud mein abhi saare missions nahi dikh rahe, isliye PC chalu rahega.
+%d mission%s in the cloud. You can switch this PC off. | {1} मिशन क्लाउड में हैं। आप यह PC बंद कर सकते हैं। | {1} mission cloud mein hain. Aap yeh PC band kar sakte ho.
+# cloud engine
+Windows could not open the saved cloud keys. Connect the accounts again. | Windows सेव की हुई क्लाउड कुंजियाँ नहीं खोल सका। अकाउंट फिर से जोड़ें। | Windows save ki hui cloud keys nahi khol saka. Accounts phir se jodo.
+Windows could not encrypt the cloud keys, so they were not saved. They work until you close the app. | Windows क्लाउड कुंजियाँ एन्क्रिप्ट नहीं कर सका, इसलिए वे सेव नहीं हुईं। ऐप बंद होने तक काम करेंगी। | Windows cloud keys encrypt nahi kar saka, isliye save nahi hui. App band hone tak kaam karengi.
+No answer in time | समय पर जवाब नहीं आया | Time par jawaab nahi aaya
+No internet, or the address does not exist yet | इंटरनेट नहीं है, या पता अभी मौजूद नहीं है | Internet nahi hai, ya address abhi maujood nahi hai
+Could not connect | कनेक्ट नहीं हो सका | Connect nahi ho saka
+Connection problem | कनेक्शन में समस्या | Connection mein problem
+Error %d | त्रुटि {1} | Error {1}
+Checking | जाँच हो रही है | Check ho raha hai
+This key belongs to no account. Make it again with the button above. | यह कुंजी किसी अकाउंट की नहीं है। ऊपर के बटन से फिर बनाएँ। | Yeh key kisi account ki nahi hai. Upar ke button se phir banao.
+This is not a Cloudflare key. Copy it again from the last page Cloudflare showed. | यह Cloudflare कुंजी नहीं है। Cloudflare के आख़िरी पेज से फिर कॉपी करें। | Yeh Cloudflare key nahi hai. Cloudflare ke aakhri page se phir copy karo.
+Cloudflare does not accept this key. Copy it again. | Cloudflare यह कुंजी स्वीकार नहीं करता। फिर कॉपी करें। | Cloudflare yeh key accept nahi karta. Phir copy karo.
+The key lacks permission for %s. Make it again with the button above and leave the ticks as they are. | कुंजी में {1} की अनुमति नहीं है। ऊपर के बटन से फिर बनाएँ और निशान वैसे ही रहने दें। | Key mein {1} ki permission nahi hai. Upar ke button se phir banao aur ticks waise hi rehne do.
+Connected to %s | {1} से जुड़ा | {1} se juda
+GitHub does not accept this key. Copy it again. | GitHub यह कुंजी स्वीकार नहीं करता। फिर कॉपी करें। | GitHub yeh key accept nahi karta. Phir copy karo.
+The key works, but it cannot see the private repository %s. Create it with the first button, then edit the key: Repository access, Only select repositories, %s. | कुंजी चलती है, पर निजी रिपॉज़िटरी {1} नहीं देख सकती। पहले बटन से उसे बनाएँ, फिर कुंजी बदलें: Repository access, Only select repositories, {2}। | Key chalti hai, par private repository {1} nahi dekh sakti. Pehle button se use banao, phir key edit karo: Repository access, Only select repositories, {2}.
+The key lacks permission for %s. Make it again with the button and leave the settings as they are. | कुंजी में {1} की अनुमति नहीं है। बटन से फिर बनाएँ और सेटिंग्स वैसी ही रहने दें। | Key mein {1} ki permission nahi hai. Button se phir banao aur settings waisi hi rehne do.
+The key may read but not write. Make it again with the button and leave the settings as they are. | कुंजी पढ़ सकती है पर लिख नहीं सकती। बटन से फिर बनाएँ और सेटिंग्स वैसी ही रहने दें। | Key padh sakti hai par likh nahi sakti. Button se phir banao aur settings waisi hi rehne do.
+Connected to %s, private%s | {1} से जुड़ा, निजी{2} | {1} se juda, private{2}
+. This key also opens %d other private repositories. Safer: make one for %s only | । यह कुंजी {1} और निजी रिपॉज़िटरी भी खोलती है। बेहतर है कि सिर्फ़ {2} के लिए बनाएँ | . Yeh key {1} aur private repositories bhi kholti hai. Behtar hai ki sirf {2} ke liye banao
+Database | डेटाबेस | Database
+Private address | निजी पता | Private address
+Cloud engine | क्लाउड इंजन | Cloud engine
+Workflow | वर्कफ़्लो | Workflow
+First contact | पहला संपर्क | Pehla contact
+The new address does not answer yet (%s). Wait a few minutes, then press Repair. | नया पता अभी जवाब नहीं दे रहा ({1})। कुछ मिनट रुककर “ठीक करें” दबाएँ। | Naya address abhi jawaab nahi de raha ({1}). Kuch minute ruk kar “Theek karo” dabao.
+The agents could not be sent. Press Repair to try again. | एजेंट भेजे नहीं जा सके। फिर कोशिश के लिए “ठीक करें” दबाएँ। | Agents bheje nahi ja sake. Phir try karne ke liye “Theek karo” dabao.
+The cloud cannot write to %s, or it is not private. | क्लाउड {1} में लिख नहीं सकता, या वह निजी नहीं है। | Cloud {1} mein likh nahi sakta, ya woh private nahi hai.
+No free AI service answered in the cloud: %s | क्लाउड में किसी मुफ़्त AI सेवा ने जवाब नहीं दिया: {1} | Cloud mein kisi free AI service ne jawaab nahi diya: {1}
+Answered by %s | {1} ने जवाब दिया | {1} ne jawaab diya
+The cloud works. Answered by %s. | क्लाउड काम कर रहा है। {1} ने जवाब दिया। | Cloud kaam kar raha hai. {1} ne jawaab diya.
+The cloud test failed: %s | क्लाउड की जाँच असफल: {1} | Cloud test fail hua: {1}
+Cloudflare did not delete everything: %s | Cloudflare ने सब कुछ नहीं मिटाया: {1} | Cloudflare ne sab kuch delete nahi kiya: {1}
+The cloud was disconnected. Continue it here. | क्लाउड का कनेक्शन हटा दिया गया। यहाँ जारी रखें। | Cloud ka connection hata diya gaya. Yahan jaari rakho.
+%s needs this computer, so this stays here. | {1} को यह कंप्यूटर चाहिए, इसलिए यह यहीं रहेगा। | {1} ko yeh computer chahiye, isliye yeh yahin rahega.
+The step “%s” needs this computer. | चरण “{1}” को यह कंप्यूटर चाहिए। | Step “{1}” ko yeh computer chahiye.
+It has pictures attached, and the cloud cannot look at pictures. | इसमें तस्वीरें जुड़ी हैं, और क्लाउड तस्वीरें नहीं देख सकता। | Isme photos judi hain, aur cloud photos nahi dekh sakta.
+It sounds like work on this computer, which is off then. | यह इसी कंप्यूटर का काम लगता है, जो तब बंद होगा। | Yeh isi computer ka kaam lagta hai, jo tab band hoga.
+The cloud is not connected. | क्लाउड जुड़ा नहीं है। | Cloud juda nahi hai.
+The cloud did not take the mission: %s | क्लाउड ने मिशन नहीं लिया: {1} | Cloud ne mission nahi liya: {1}
+The cloud did not store the mission completely, so it was not handed over. | क्लाउड ने मिशन पूरा सेव नहीं किया, इसलिए उसे सौंपा नहीं गया। | Cloud ne mission poora save nahi kiya, isliye use saunpa nahi gaya.
+not needed | ज़रूरत नहीं | zaroorat nahi
+cannot be read | पढ़ी नहीं जा सकती | padhi nahi ja sakti
+may hold a password or key | पासवर्ड या कुंजी हो सकती है | password ya key ho sakti hai
+over 5 MB | 5 MB से बड़ी | 5 MB se badi
+a key was found inside | अंदर एक कुंजी मिली | andar ek key mili
+This folder is too large: at most 1,500 files and 40 MB. | यह फ़ोल्डर बहुत बड़ा है: ज़्यादा से ज़्यादा 1,500 फ़ाइलें और 40 MB। | Yeh folder bahut bada hai: zyada se zyada 1,500 files aur 40 MB.
+There is nothing in this folder that can be uploaded. | इस फ़ोल्डर में अपलोड करने लायक कुछ नहीं है। | Is folder mein upload karne layak kuch nahi hai.
+The repository is not private any more, so nothing was uploaded. | रिपॉज़िटरी अब निजी नहीं है, इसलिए कुछ अपलोड नहीं हुआ। | Repository ab private nahi hai, isliye kuch upload nahi hua.
+The upload stopped: %s | अपलोड रुक गया: {1} | Upload ruk gaya: {1}
+No internet connection. | इंटरनेट कनेक्शन नहीं है। | Internet connection nahi hai.
+The cloud engine is missing or does not know this app. Press Repair. | क्लाउड इंजन नहीं मिला या इस ऐप को नहीं पहचानता। “ठीक करें” दबाएँ। | Cloud engine nahi mila ya is app ko nahi pehchanta. “Theek karo” dabao.
+Today's free allowance of the cloud is used up. It returns at midnight UTC. | क्लाउड की आज की मुफ़्त सीमा पूरी हो गई। आधी रात UTC पर फिर मिलेगी। | Cloud ki aaj ki free limit khatam ho gayi. Aadhi raat UTC par phir milegi.
+The cloud answered: %s | क्लाउड का जवाब: {1} | Cloud ka jawaab: {1}
+No tests were run. | कोई टेस्ट नहीं चला। | Koi test nahi chala.
+The test machine gave no result: %s. | टेस्ट मशीन ने नतीजा नहीं दिया: {1}। | Test machine ne result nahi diya: {1}.
+This kind of project has no automatic tests, so nothing was proven. | इस तरह के प्रोजेक्ट के लिए स्वचालित टेस्ट नहीं हैं, इसलिए कुछ साबित नहीं हुआ। | Is tarah ke project ke liye automatic tests nahi hain, isliye kuch saabit nahi hua.
+Tests %s in round %d: %s. | टेस्ट राउंड {2} में {1}: {3}। | Tests round {2} mein {1}: {3}.
+still find faults | अब भी ग़लतियाँ मिलीं | ab bhi galtiyan mili
+Save the files of “%s” to Documents, or not | “{1}” की फ़ाइलें Documents में सेव करनी हैं या नहीं | “{1}” ki files Documents mein save karni hain ya nahi
+Merge its changes on GitHub, or not. Nothing was merged | GitHub पर इसके बदलाव मर्ज करने हैं या नहीं। कुछ भी मर्ज नहीं किया गया | GitHub par iske badlav merge karne hain ya nahi. Kuch bhi merge nahi kiya gaya
+Continue “%s”, or not | “{1}” जारी रखना है या नहीं | “{1}” jaari rakhna hai ya nahi
+%d mission%s finished in the cloud%s. %s | क्लाउड में {1} मिशन पूरे हुए{3}। {4} | Cloud mein {1} mission poore hue{3}. {4}
+, %d paused | , {1} रुके | , {1} ruke
+One decision waits for you. | एक फ़ैसला आपका इंतज़ार कर रहा है। | Ek faisla aapka intezaar kar raha hai.
+%d decisions wait for you. | {1} फ़ैसले आपका इंतज़ार कर रहे हैं। | {1} faisle aapka intezaar kar rahe hain.
+Nothing waits for you. | आपके लिए कुछ बाक़ी नहीं है। | Aapke liye kuch baaki nahi hai.
+Workflow steps | वर्कफ़्लो के चरण | Workflow steps
+Cloud requests | क्लाउड अनुरोध | Cloud requests
+Database writes | डेटाबेस लेखन | Database writes
+GitHub test minutes | GitHub टेस्ट मिनट | GitHub test minutes
+this month | इस महीने | is mahine
+Answers | जवाब देता है | Jawaab deta hai
+Not asked yet | अभी पूछा नहीं गया | Abhi poocha nahi gaya
+Watchdog | निगरानी | Nigrani
+Looks after missions every 15 minutes | हर 15 मिनट में मिशन देखता है | Har 15 minute mein missions dekhta hai
+Starts within 15 minutes | 15 मिनट के अंदर शुरू होगा | 15 minute ke andar shuru hoga
+Last seen %s ago. Press Repair | आख़िरी बार {1} पहले दिखा। “ठीक करें” दबाएँ | Aakhri baar {1} pehle dikha. “Theek karo” dabao
+. %d resting at a limit | । {1} सीमा पर रुकी हैं | . {1} limit par ruki hain
+. The key works %d more days | । कुंजी {1} दिन और चलेगी | . Key {1} din aur chalegi
+. The key has expired. Make a new one | । कुंजी ख़त्म हो गई। नई बनाएँ | . Key expire ho gayi. Nayi banao
+GitHub is testing the work | GitHub काम की जाँच कर रहा है | GitHub kaam test kar raha hai
+Stopped by you | आपने रोका | Aapne roka
+# life and work of the agents
+Eating | खाना खा रहे हैं | Khaana kha rahe hain
+Fetching token food | टोकन खाना ला रहे हैं | Token food la rahe hain
+Cooking | खाना बना रहे हैं | Khaana bana rahe hain
+Getting a drink | पीने को कुछ ला रहे हैं | Peene ko kuch la rahe hain
+Relaxing | आराम कर रहे हैं | Aaram kar rahe hain
+Reading | पढ़ रहे हैं | Padh rahe hain
+Choosing a book | किताब चुन रहे हैं | Kitaab chun rahe hain
+Playing arcade | आर्केड खेल रहे हैं | Arcade khel rahe hain
+Playing console | कंसोल पर खेल रहे हैं | Console par khel rahe hain
+Playing chess | शतरंज खेल रहे हैं | Chess khel rahe hain
+Playing table tennis | टेबल टेनिस खेल रहे हैं | Table tennis khel rahe hain
+Sitting outside | बाहर बैठे हैं | Bahar baithe hain
+On the swing | झूले पर हैं | Jhoole par hain
+Watching the pond | तालाब देख रहे हैं | Talaab dekh rahe hain
+Washing hands | हाथ धो रहे हैं | Haath dho rahe hain
+In the bathroom | बाथरूम में हैं | Bathroom mein hain
+In the bath | नहा रहे हैं | Naha rahe hain
+Personal project | अपना प्रोजेक्ट | Apna project
+Tinkering | कुछ जोड़-तोड़ कर रहे हैं | Kuch jod-tod kar rahe hain
+Checking systems | सिस्टम जाँच रहे हैं | Systems check kar rahe hain
+Making coffee | कॉफ़ी बना रहे हैं | Coffee bana rahe hain
+Having a snack | नाश्ता कर रहे हैं | Snack kha rahe hain
+Looking out over the city | शहर देख रहे हैं | Sheher dekh rahe hain
+Talking shop | काम की बातें कर रहे हैं | Kaam ki baatein kar rahe hain
+Tending the bonsai | बोनसाई सँवार रहे हैं | Bonsai sanwaar rahe hain
+Keeping the cat company | बिल्ली के साथ हैं | Billi ke saath hain
+Settling in | अभी आए हैं | Abhi aaye hain
+Walking | चल रहे हैं | Chal rahe hain
+Waking up | जाग रहे हैं | Jaag rahe hain
+Acknowledging | आदेश ले रहे हैं | Order le rahe hain
+Preparing | तैयारी कर रहे हैं | Taiyaari kar rahe hain
+Activating ability | क्षमता जगा रहे हैं | Ability activate kar rahe hain
+Researching | रिसर्च कर रहे हैं | Research kar rahe hain
+Gaming | खेल रहे हैं | Khel rahe hain
+Completing | पूरा किया | Poora kiya
+Recovering | सुधार रहे हैं | Theek kar rahe hain
+Waiting for approval | मंज़ूरी का इंतज़ार | Approval ka intezaar
+Waiting for your approval | आपकी मंज़ूरी का इंतज़ार | Aapki manzoori ka intezaar
+Finished the work | काम पूरा किया | Kaam poora kiya
+The work was interrupted | काम बीच में रुक गया | Kaam beech mein ruk gaya
+Free again | फिर से ख़ाली | Phir se khaali
+Setback | रुकावट | Rukawat
+Pausing | ठहरे हैं | Thehre hain
+Drinking | पी रहे हैं | Pee rahe hain
+Bathroom | बाथरूम | Bathroom
+Talking | बातें कर रहे हैं | Baatein kar rahe hain
+Brushing teeth | दाँत साफ़ कर रहे हैं | Daant saaf kar rahe hain
+Waiting for resources | साधनों का इंतज़ार | Resources ka intezaar
+Waiting for a colleague | साथी का इंतज़ार | Saathi ka intezaar
+Overseeing | निगरानी कर रहे हैं | Nigrani kar rahe hain
+Planning the mission | मिशन की योजना बना रहे हैं | Mission plan kar rahe hain
+Handing out the tasks | काम बाँट रहे हैं | Kaam baant rahe hain
+Getting the task | काम ले रहे हैं | Kaam le rahe hain
+No connection to the cloud | क्लाउड से कनेक्शन नहीं है | Cloud se connection nahi hai
+Planning in the cloud | क्लाउड में योजना बना रहे हैं | Cloud mein plan kar rahe hain
+%s, in the cloud | {1}, क्लाउड में | {1}, cloud mein
+Repairing “%s” | “{1}” ठीक कर रहे हैं | “{1}” theek kar rahe hain
+Waiting for the repair | सुधार का इंतज़ार | Theek hone ka intezaar
+Waiting for %s | {1} का इंतज़ार | {1} ka intezaar
+Next in line | अगली बारी | Agli baari
+Following the mission | मिशन पर नज़र रखे हैं | Mission par nazar rakhe hain
+Paused by you | आपने रोका | Aapne roka
+It moves to the cloud | यह क्लाउड में जा रहा है | Yeh cloud mein ja raha hai
+%s is working and will not be interrupted. | {1} काम कर रहे हैं, उन्हें बीच में नहीं रोका जाएगा। | {1} kaam kar rahe hain, unhe beech mein nahi roka jayega.
+%s is in use. | {1} इस्तेमाल में है। | {1} use mein hai.
+%s is reserved. | {1} आरक्षित है। | {1} reserved hai.
+# rooms
+Bedroom | शयनकक्ष | Bedroom
+Knowledge archive | ज्ञान का संग्रह | Knowledge archive
+Mission recovery centre | मिशन सुधार केंद्र | Mission recovery centre
+Command and meeting room | कमान और मीटिंग कक्ष | Command aur meeting room
+Security oversight | सुरक्षा निगरानी | Security oversight
+Desktop operations | डेस्कटॉप संचालन | Desktop operations
+Research centre | रिसर्च केंद्र | Research centre
+Automation workshop | ऑटोमेशन वर्कशॉप | Automation workshop
+Creative studio | क्रिएटिव स्टूडियो | Creative studio
+Experimental laboratory | प्रयोगशाला | Experiment lab
+Resource treasury | संसाधन कोष | Resource treasury
+Kitchen and dining | रसोई और भोजन | Kitchen aur dining
+Living room | बैठक | Living room
+Recreation room | मनोरंजन कक्ष | Recreation room
+Garden | बग़ीचा | Garden
+Staircase | सीढ़ियाँ | Seedhiyan
+Engineering studio | इंजीनियरिंग स्टूडियो | Engineering studio
+# roles
+Six-Discipline Engineering | छह विधाओं की इंजीनियरिंग | Six-Discipline Engineering
+Knowledge Control | ज्ञान प्रबंधन | Knowledge Control
+Computer Operations | कंप्यूटर संचालन | Computer Operations
+Deep Research | गहन रिसर्च | Deep Research
+Automation Architecture | ऑटोमेशन निर्माण | Automation Architecture
+Creative Production | रचनात्मक निर्माण | Creative Production
+Persistent Execution | अडिग क्रियान्वयन | Persistent Execution
+Resource Stewardship | संसाधन प्रबंधन | Resource Stewardship
+Supreme Command | सर्वोच्च कमान | Supreme Command
+Research and Evolution | शोध और विकास | Research aur Evolution
+System Authority | सिस्टम अधिकार | System Authority
+# composed at run time
+%d of %d steps, tests %s | {2} में से {1} चरण, टेस्ट: {3} | {2} mein se {1} step, tests: {3}

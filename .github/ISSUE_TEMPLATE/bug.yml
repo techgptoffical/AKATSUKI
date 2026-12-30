@@ -1,0 +1,27 @@
+name: Something does not work
+description: Tell us what happened
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not paste API keys, passwords or private conversations. This page is public."
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, what did you expect, and what happened?
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: AKATSUKI version
+      description: Settings, Display and about
+    validations: { required: true }
+  - type: input
+    id: pc
+    attributes:
+      label: Windows version and graphics card
+  - type: input
+    id: ai
+    attributes:
+      label: AI services you connected
+      description: For example Kilo Gateway and Google Gemini. Names only, never the key

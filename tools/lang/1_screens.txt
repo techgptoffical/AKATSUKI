@@ -1,0 +1,266 @@
+# menu and headquarters
+Headquarters | मुख्यालय | Headquarters
+Missions | मिशन | Missions
+Live workspace | लाइव वर्कस्पेस | Live workspace
+Cloud | क्लाउड | Cloud
+Activity | गतिविधि | Activity
+Agents | एजेंट | Agents
+Settings | सेटिंग्स | Settings
+Connect AI | AI जोड़ें | AI jodo
+%d AI service%s | {1} AI सेवाएँ | {1} AI services
+Fold the sidebar (Ctrl+B) | साइडबार समेटें (Ctrl+B) | Sidebar band karo (Ctrl+B)
+Show the sidebar (Ctrl+B) | साइडबार दिखाएँ (Ctrl+B) | Sidebar dikhao (Ctrl+B)
+Ask an agent, or give the team a mission | किसी एजेंट से पूछें, या टीम को मिशन दें | Kisi agent se poocho, ya team ko mission do
+Planning | योजना बन रही है | Planning ho rahi hai
+Meeting | मीटिंग | Meeting
+Working | काम चल रहा है | Kaam chal raha hai
+Waiting for you | आपका इंतज़ार है | Aapka intezaar hai
+Paused | रुका हुआ | Ruka hua
+Completed | पूरा हुआ | Poora hua
+Stopped | बंद किया गया | Band kiya gaya
+In the cloud | क्लाउड में | Cloud mein
+Whole house | पूरा घर | Poora ghar
+Go to a room | किसी कमरे में जाएँ | Kisi kamre mein jao
+Zoom out | दूर से देखें | Door se dekho
+Zoom in | पास से देखें | Paas se dekho
+Whole house (Home) | पूरा घर (Home) | Poora ghar (Home)
+House only, full screen (F11) | सिर्फ़ घर, पूरी स्क्रीन (F11) | Sirf ghar, poori screen (F11)
+Connect an AI service first. A free one takes one click. | पहले कोई AI सेवा जोड़ें। मुफ़्त सेवा एक क्लिक में जुड़ जाती है। | Pehle koi AI service jodo. Free wali ek click mein jud jaati hai.
+Attach files | फ़ाइलें जोड़ें | Files jodo
+Documents, code and images | दस्तावेज़, कोड और तस्वीरें | Documents, code aur photos
+Could not read %s. | {1} पढ़ी नहीं जा सकी। | {1} padhi nahi ja saki.
+%s is over 4 MB. | {1} 4 MB से बड़ी है। | {1} 4 MB se badi hai.
+%s cannot be read. Use a document, text, code or image file. | {1} पढ़ी नहीं जा सकती। दस्तावेज़, टेक्स्ट, कोड या तस्वीर की फ़ाइल दें। | {1} padhi nahi ja sakti. Document, text, code ya photo ki file do.
+Mission complete. | मिशन पूरा हुआ। | Mission poora hua.
+The work is finished. Save it? | काम पूरा हो गया। सेव करें? | Kaam poora ho gaya. Save karein?
+%s\n%s to %s | {1}\n{2} यहाँ सेव होगा: {3} | {1}\n{2} yahan save hoga: {3}
+%d file%s and the team notes | {1} फ़ाइलें और टीम के नोट्स | {1} files aur team ke notes
+The team notes | टीम के नोट्स | Team ke notes
+the team notes | टीम के नोट्स | team ke notes
+The work is finished. Save %s to\n%s? | काम पूरा हो गया। {1} यहाँ सेव करें?\n{2} | Kaam poora ho gaya. {1} yahan save karein?\n{2}
+Full access is on. You can change it in Settings, Permissions. | पूरी अनुमति चालू है। इसे सेटिंग्स, अनुमतियाँ में बदल सकते हैं। | Full access on hai. Ise Settings, Permissions mein badal sakte ho.
+Look first | पहले देखें | Pehle dekho
+Allow everything | सब की अनुमति दें | Sab allow karo
+Full access: normal work is not asked about again | पूरी अनुमति: सामान्य काम के लिए दोबारा नहीं पूछा जाएगा | Full access: normal kaam ke liye dobara nahi poocha jayega
+Do not allow | अनुमति न दें | Allow mat karo
+Save | सेव करें | Save karo
+%d agents are working | {1} एजेंट काम कर रहे हैं | {1} agents kaam kar rahe hain
+Watch the work | काम देखें | Kaam dekho
+Mission: %s | मिशन: {1} | Mission: {1}
+There is no report yet. It comes when a cloud mission ends. | अभी कोई रिपोर्ट नहीं है। क्लाउड मिशन पूरा होने पर आएगी। | Abhi koi report nahi hai. Cloud mission khatam hone par aayegi.
+Report from %s | {1} की रिपोर्ट | {1} ki report
+Read aloud | पढ़कर सुनाएँ | Padh kar sunao
+Close | बंद करें | Band karo
+Done: %s | हो गया: {1} | Ho gaya: {1}
+Not done: %s | नहीं हुआ: {1} | Nahi hua: {1}
+Files: %s | फ़ाइलें: {1} | Files: {1}
+%s and %d more | {1} और {2} और भी | {1} aur {2} aur bhi
+%d AI answers, %d test minutes | {1} AI जवाब, {2} टेस्ट मिनट | {1} AI jawaab, {2} test minute
+Test log | टेस्ट लॉग | Test log
+Changes on GitHub | GitHub पर बदलाव | GitHub par badlav
+Open mission | मिशन खोलें | Mission kholo
+Your decision | आपका फ़ैसला | Aapka faisla
+Used so far. %s. Spent: 0. | अब तक इस्तेमाल: {1}। ख़र्च: 0। | Ab tak istemal: {1}. Kharcha: 0.
+Open %s | {1} खोलें | {1} kholo
+Open | खोलें | Kholo
+%d mission%s safe in the cloud | {1} मिशन क्लाउड में सुरक्षित हैं | {1} mission cloud mein safe hain
+Keep this PC on | PC चालू रखें | PC chalu rakho
+Shut down now | अभी बंद करें | Abhi band karo
+This PC switches off in %d seconds. Programs with unsaved work can still stop it. | यह PC {1} सेकंड में बंद होगा। बिना सेव किए काम वाले प्रोग्राम इसे अब भी रोक सकते हैं। | Yeh PC {1} second mein band hoga. Bina save kiye kaam wale program ise ab bhi rok sakte hain.
+Test: the PC would switch off now. | टेस्ट: PC अभी बंद हो जाता। | Test: PC abhi band ho jata.
+Waiting for your answer | आपके जवाब का इंतज़ार | Aapke jawaab ka intezaar
+Sleeping | सो रहे हैं | So rahe hain
+Idle | ख़ाली | Khaali
+# conversation panel
+Open the conversation | बातचीत खोलें | Baatcheet kholo
+About %s | {1} के बारे में | {1} ke baare mein
+Narrower | छोटा करें | Chhota karo
+Wider | बड़ा करें | Bada karo
+Minimise | छिपाएँ | Chhupao
+Close (Esc) | बंद करें (Esc) | Band karo (Esc)
+Message %s | {1} को संदेश लिखें | {1} ko message likho
+Organise a mission for my team | मेरी टीम के लिए मिशन तैयार करो | Meri team ke liye mission taiyaar karo
+What is the team working on? | टीम किस पर काम कर रही है? | Team kis par kaam kar rahi hai?
+Build a website for my small shop | मेरी छोटी दुकान के लिए वेबसाइट बनाओ | Meri chhoti dukaan ke liye website banao
+Explain how you would design an app | समझाओ कि ऐप कैसे डिज़ाइन करोगे | Samjhao ki app kaise design karoge
+Remember that I prefer short answers | याद रखो कि मुझे छोटे जवाब पसंद हैं | Yaad rakho ki mujhe chhote jawaab pasand hain
+What do you remember about me? | मेरे बारे में क्या याद है? | Mere baare mein kya yaad hai?
+Open YouTube | YouTube खोलो | YouTube kholo
+What windows are open? | कौन-कौन सी विंडो खुली हैं? | Kaun kaun si window khuli hain?
+Find the latest on solar panels, with sources | सोलर पैनल की ताज़ा जानकारी स्रोतों के साथ ढूँढो | Solar panel ki taaza jaankari sources ke saath dhoondo
+Compare two ideas for me | मेरे लिए दो विचारों की तुलना करो | Mere liye do ideas compare karo
+Every day at 9:00, give me a short plan | हर दिन 9:00 बजे मुझे छोटी योजना दो | Har din 9:00 baje mujhe chhota plan do
+Show my workflows | मेरे वर्कफ़्लो दिखाओ | Mere workflows dikhao
+Design a simple logo as SVG | SVG में एक सादा लोगो बनाओ | SVG mein ek simple logo banao
+Write a video script | वीडियो की स्क्रिप्ट लिखो | Video ki script likho
+Is any mission paused? | क्या कोई मिशन रुका है? | Kya koi mission ruka hai?
+What went wrong last time? | पिछली बार क्या गड़बड़ हुई? | Pichhli baar kya gadbad hui?
+Show today's AI usage | आज का AI इस्तेमाल दिखाओ | Aaj ka AI istemal dikhao
+Which free models are we using? | हम कौन से मुफ़्त मॉडल इस्तेमाल कर रहे हैं? | Hum kaun se free models use kar rahe hain?
+Compare two models on one question | एक सवाल पर दो मॉडल की तुलना करो | Ek sawaal par do models compare karo
+How could the team work better? | टीम बेहतर कैसे काम कर सकती है? | Team behtar kaise kaam kar sakti hai?
+Review the last mission | पिछले मिशन की जाँच करो | Pichhle mission ki jaanch karo
+Is this link safe? | क्या यह लिंक सुरक्षित है? | Kya yeh link safe hai?
+Connect an AI service | AI सेवा जोड़ें | AI service jodo
+%d step%s | {1} चरण | {1} step
+%d failed | {1} असफल | {1} fail
+Energy | ऊर्जा | Energy
+Food | खाना | Khaana
+Social | मेलजोल | Mel-jol
+Model | मॉडल | Model
+Remembers | याद है | Yaad hai
+Clear conversation and memory | बातचीत और याददाश्त मिटाएँ | Baatcheet aur yaaddasht mitao
+Thinking | सोच रहे हैं | Soch rahe hain
+# speaking
+Ready | तैयार | Taiyaar
+Listening | सुन रहे हैं | Sun rahe hain
+Understanding | समझ रहे हैं | Samajh rahe hain
+Speaking | बोल रहे हैं | Bol rahe hain
+Connecting | जुड़ रहे हैं | Jud rahe hain
+Working, you can go on talking | काम चल रहा है, आप बात जारी रख सकते हैं | Kaam chal raha hai, aap baat jaari rakh sakte ho
+Microphone is muted. Press to speak | माइक बंद है। बोलने के लिए दबाएँ | Mic band hai. Bolne ke liye dabao
+Muted | आवाज़ बंद | Awaaz band
+Say what you need | बोलिए, क्या चाहिए | Bolo, kya chahiye
+Done speaking | बोल चुके | Bol chuka
+Mute the microphone | माइक बंद करें | Mic band karo
+Mute the voice | आवाज़ बंद करें | Awaaz band karo
+End the conversation (Esc) | बातचीत ख़त्म करें (Esc) | Baatcheet khatam karo (Esc)
+Your team | आपकी टीम | Aapki team
+Attach a file | फ़ाइल जोड़ें | File jodo
+Talk (Ctrl+Space) | बात करें (Ctrl+Space) | Baat karo (Ctrl+Space)
+Send (Enter) | भेजें (Enter) | Bhejo (Enter)
+Allow all | सब की अनुमति | Sab allow karo
+Please let go of the mouse | कृपया माउस छोड़ दें | Please mouse chhod do
+Borrowing mouse, keys | माउस और कीबोर्ड इस्तेमाल में | Mouse aur keyboard use mein
+You can keep working | आप अपना काम जारी रखें | Aap apna kaam jaari rakho
+Press to talk | बात करने के लिए दबाएँ | Baat karne ke liye dabao
+# missions and activity
+Describe what the team should make | लिखें कि टीम क्या बनाए | Likho ki team kya banaye
+What should the team make? | टीम क्या बनाए? | Team kya banaye?
+They split the work, use their own tools, check each other, and ask you before anything is saved. | वे काम बाँटते हैं, अपने औज़ार इस्तेमाल करते हैं, एक-दूसरे की जाँच करते हैं और कुछ भी सेव करने से पहले आपसे पूछते हैं। | Woh kaam baantte hain, apne tools use karte hain, ek doosre ko check karte hain, aur kuch bhi save karne se pehle aapse poochte hain.
+A website for my small shop | मेरी छोटी दुकान की वेबसाइट | Meri chhoti dukaan ki website
+A one-page business plan | एक पन्ने का बिज़नेस प्लान | Ek page ka business plan
+A script that sorts my photos | मेरी फ़ोटो छाँटने वाली स्क्रिप्ट | Meri photos sort karne wali script
+Research with sources | स्रोतों के साथ रिसर्च | Sources ke saath research
+Connect an AI service first | पहले AI सेवा जोड़ें | Pehle AI service jodo
+Connect an AI service first. | पहले AI सेवा जोड़ें। | Pehle AI service jodo.
+Open mission folder | मिशन का फ़ोल्डर खोलें | Mission ka folder kholo
+The cloud has it. You can switch this PC off. | मिशन क्लाउड में पहुँच गया। अब आप यह PC बंद कर सकते हैं। | Mission cloud mein pahunch gaya. Ab aap yeh PC band kar sakte ho.
+Tests on a clean machine | साफ़ मशीन पर टेस्ट | Clean machine par tests
+passed | पास | pass
+FAILED | फ़ेल | FAIL
+No result | कोई नतीजा नहीं | Koi result nahi
+Round %d: %s | राउंड {1}: {2} | Round {1}: {2}
+Round %d | राउंड {1} | Round {1}
+Log | लॉग | Log
+Changes on GitHub, not merged | GitHub पर बदलाव, मर्ज नहीं किए गए | GitHub par badlav, merge nahi kiye gaye
+today | आज | aaj
+Today | आज | Aaj
+January | जनवरी | January
+February | फ़रवरी | February
+March | मार्च | March
+April | अप्रैल | April
+May | मई | May
+June | जून | June
+July | जुलाई | July
+August | अगस्त | August
+September | सितंबर | September
+October | अक्टूबर | October
+November | नवंबर | November
+December | दिसंबर | December
+Watch live | लाइव देखें | Live dekho
+Open the recording | रिकॉर्डिंग खोलें | Recording kholo
+Run in the cloud | क्लाउड में चलाएँ | Cloud mein chalao
+Goes on in your cloud, also when this PC is off | आपके क्लाउड में चलता रहेगा, PC बंद होने पर भी | Aapke cloud mein chalta rahega, PC band hone par bhi
+Do not save | सेव न करें | Save mat karo
+Save to Documents | Documents में सेव करें | Documents mein save karo
+Discard | हटा दें | Hata do
+Continue | जारी रखें | Jaari rakho
+Show files | फ़ाइलें दिखाएँ | Files dikhao
+The team is deciding who does what. | टीम तय कर रही है कि कौन क्या करेगा। | Team tay kar rahi hai ki kaun kya karega.
+No plan was made. | कोई योजना नहीं बनी। | Koi plan nahi bana.
+Steps | चरण | Steps
+%d of %d | {2} में से {1} | {2} mein se {1}
+Done | हो गया | Ho gaya
+Getting ready | तैयारी | Taiyaari
+Trying again | फिर कोशिश | Phir koshish
+Next | अगला | Agla
+Show the result | नतीजा दिखाएँ | Result dikhao
+Made with %s | {1} से बनाया | {1} se banaya
+Files | फ़ाइलें | Files
+Everything | सब कुछ | Sab kuch
+Actions | काम | Kaam
+Events | घटनाएँ | Events
+received a mission: %s | मिशन मिला: {1} | mission mila: {1}
+planned %d step%s | {1} चरणों की योजना बनाई | {1} step ka plan banaya
+checked the files and repairs: %s | फ़ाइलें जाँचीं और सुधार रहे हैं: {1} | files check ki aur theek kar rahe hain: {1}
+Checked the files | फ़ाइलें जाँचीं | Files check ki
+could not finish: %s | पूरा नहीं कर सके: {1} | poora nahi kar sake: {1}
+finished “%s” | “{1}” पूरा किया | “{1}” poora kiya
+started “%s” | “{1}” शुरू किया | “{1}” shuru kiya
+Direct order | सीधा आदेश | Seedha order
+is repairing “%s” | “{1}” ठीक कर रहे हैं | “{1}” theek kar rahe hain
+asked for your approval | आपकी मंज़ूरी माँगी | aapki manzoori maangi
+received your answer: %s | आपका जवाब मिला: {1} | aapka jawaab mila: {1}
+save it | सेव करें | save karo
+do not save | सेव न करें | save mat karo
+completed the mission | मिशन पूरा किया | mission poora kiya
+handed the mission to the cloud | मिशन क्लाउड को सौंपा | mission cloud ko saunpa
+stopped the mission | मिशन बंद किया | mission band kiya
+paused the mission: %s | मिशन रोका: {1} | mission roka: {1}
+Nothing here yet | अभी यहाँ कुछ नहीं है | Abhi yahan kuch nahi hai
+Everything the agents really do for you is listed here: opened apps, searches, files, missions and approvals. Life in the house is not part of it. | एजेंट आपके लिए जो असली काम करते हैं, वह सब यहाँ दिखता है: खोले गए ऐप, खोज, फ़ाइलें, मिशन और मंज़ूरियाँ। घर की दिनचर्या इसमें शामिल नहीं है। | Agents aapke liye jo asli kaam karte hain, sab yahan dikhta hai: khole gaye apps, searches, files, missions aur approvals. Ghar ki life isme shamil nahi hai.
+# live workspace
+Tests | टेस्ट | Tests
+Screenshots | स्क्रीनशॉट | Screenshots
+Where it runs | कहाँ चल रहा है | Kahan chal raha hai
+What is happening | क्या हो रहा है | Kya ho raha hai
+Nothing to watch yet | अभी देखने को कुछ नहीं है | Abhi dekhne ko kuch nahi hai
+As soon as an agent works for you, you see it here: every step, the files as they are written, tests, and screenshots from the test machine. Afterwards the session stays as a recording. | जैसे ही कोई एजेंट आपके लिए काम करेगा, आप यहाँ देखेंगे: हर कदम, लिखी जा रही फ़ाइलें, टेस्ट और टेस्ट मशीन के स्क्रीनशॉट। बाद में सेशन रिकॉर्डिंग के रूप में रहता है। | Jaise hi koi agent aapke liye kaam karega, aap yahan dekhoge: har step, likhi ja rahi files, tests aur test machine ke screenshots. Baad mein session recording ban kar rehta hai.
+Start a mission | मिशन शुरू करें | Mission shuru karo
+Show or hide the sessions | सेशन दिखाएँ या छिपाएँ | Sessions dikhao ya chhupao
+Quick orders | सीधे आदेश | Seedhe orders
+sent back | वापस भेजा | wapas bheja
+Live | लाइव | Live
+Recorded | रिकॉर्ड किया हुआ | Recorded
+Disconnected | कनेक्शन नहीं है | Connection nahi hai
+your cloud | आपका क्लाउड | aapka cloud
+this PC | यह PC | yeh PC
+Pause | थोड़ा रुकें | Thoda ruko
+Mission | मिशन | Mission
+No step has been recorded for this session. | इस सेशन का कोई चरण रिकॉर्ड नहीं हुआ। | Is session ka koi step record nahi hua.
+No file has been written yet. | अभी कोई फ़ाइल नहीं लिखी गई। | Abhi koi file nahi likhi gayi.
+Files of a cloud mission arrive here when it is finished. | क्लाउड मिशन की फ़ाइलें पूरा होने पर यहाँ आती हैं। | Cloud mission ki files poora hone par yahan aati hain.
+This session wrote no files. | इस सेशन में कोई फ़ाइल नहीं लिखी गई। | Is session mein koi file nahi likhi gayi.
+%d line%s, %s | {1} लाइनें, {3} | {1} lines, {3}
+Open large | बड़ा करके खोलें | Bada karke kholo
+Log on GitHub | GitHub पर लॉग | GitHub par log
+The machine gave no result. | मशीन ने कोई नतीजा नहीं दिया। | Machine ne koi result nahi diya.
+File check on this PC | इस PC पर फ़ाइल जाँच | Is PC par file check
+no faults | कोई ग़लती नहीं | koi galti nahi
+No test has run in this session. Cloud missions are built and tested on a clean GitHub machine, and its results appear here. | इस सेशन में कोई टेस्ट नहीं चला। क्लाउड मिशन एक साफ़ GitHub मशीन पर बनते और जाँचे जाते हैं, और नतीजे यहाँ दिखते हैं। | Is session mein koi test nahi chala. Cloud missions ek clean GitHub machine par bante aur test hote hain, aur results yahan dikhte hain.
+No screenshots. They are taken by the test machine when a cloud mission opens the finished page in Chrome. | कोई स्क्रीनशॉट नहीं है। ये तब लिए जाते हैं जब टेस्ट मशीन क्लाउड मिशन का तैयार पेज Chrome में खोलती है। | Koi screenshot nahi hai. Yeh tab liye jaate hain jab test machine cloud mission ka taiyaar page Chrome mein kholti hai.
+Taken by the GitHub test machine. These are recordings, not a live picture. | GitHub टेस्ट मशीन ने लिए हैं। ये रिकॉर्डिंग हैं, लाइव तस्वीर नहीं। | GitHub test machine ne liye hain. Yeh recordings hain, live picture nahi.
+This PC | यह PC | Yeh PC
+Runs the app. Agents think through the AI services you connected and write files into the mission's own folder. %s can use programs here when you allow it. | ऐप यहीं चलता है। एजेंट आपकी जोड़ी हुई AI सेवाओं से सोचते हैं और मिशन के अपने फ़ोल्डर में फ़ाइलें लिखते हैं। आपकी अनुमति से {1} यहाँ प्रोग्राम इस्तेमाल कर सकते हैं। | App yahin chalta hai. Agents aapki jodi hui AI services se sochte hain aur mission ke apne folder mein files likhte hain. Aapki permission se {1} yahan programs use kar sakte hain.
+In use | इस्तेमाल में | Use mein
+Not needed | ज़रूरत नहीं | Zaroorat nahi
+Plans, thinks and keeps the state while this PC is off. It is not a computer with a screen, so there is no desktop to look at. | PC बंद रहने पर योजना बनाता है, सोचता है और काम की स्थिति सँभालता है। यह स्क्रीन वाला कंप्यूटर नहीं है, इसलिए देखने को कोई डेस्कटॉप नहीं है। | PC band rehne par plan banata hai, sochta hai aur kaam ki state sambhalta hai. Yeh screen wala computer nahi hai, isliye dekhne ko koi desktop nahi hai.
+Not connected | जुड़ा नहीं है | Juda nahi hai
+GitHub test machine | GitHub टेस्ट मशीन | GitHub test machine
+A clean Linux machine that builds and tests the files, then is thrown away. You see its log, results and screenshots. | एक साफ़ Linux मशीन जो फ़ाइलें बनाती और जाँचती है, फिर हटा दी जाती है। आप उसका लॉग, नतीजे और स्क्रीनशॉट देखते हैं। | Ek clean Linux machine jo files build aur test karti hai, phir hata di jaati hai. Aap uska log, results aur screenshots dekhte ho.
+%d round%s | {1} राउंड | {1} round
+Cloud missions only | सिर्फ़ क्लाउड मिशन के लिए | Sirf cloud missions ke liye
+# composed at run time
+%d January | {1} जनवरी | {1} January
+%d February | {1} फ़रवरी | {1} February
+%d March | {1} मार्च | {1} March
+%d April | {1} अप्रैल | {1} April
+%d May | {1} मई | {1} May
+%d June | {1} जून | {1} June
+%d July | {1} जुलाई | {1} July
+%d August | {1} अगस्त | {1} August
+%d September | {1} सितंबर | {1} September
+%d October | {1} अक्टूबर | {1} October
+%d November | {1} नवंबर | {1} November
+%d December | {1} दिसंबर | {1} December
