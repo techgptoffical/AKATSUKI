@@ -20,7 +20,7 @@ jobs:
       - name: Get Godot
         run: |
           curl -sSfL -o godot.zip https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip
-          mkdir -p .godot-editor && unzip -q godot.zip -d .godot-editor && rm godot.zip
+          python -m zipfile -e godot.zip .godot-editor; rm godot.zip
           EXE=$(find "$PWD/.godot-editor" -name '*console.exe' | head -1); [ -n "$EXE" ] || { find .godot-editor; exit 1; }
           "$EXE" --version; echo "GODOT=$EXE" >> "$GITHUB_ENV"
       - name: Cloud engine packages
